@@ -61485,7 +61485,7 @@
     },
     "nickname": "Hikomi",
     "name": "Magdalena Demska",
-    "team": "Peekaboo",
+    "team": "无队伍",
     "nationality": "Poland",
     "countryCode": "PL",
     "age": 24,
@@ -61494,6 +61494,7 @@
     "majorWins": 0,
     "historicalTeams": [
       "Let Her Cook",
+      "Peekaboo",
       "Akuma",
       "Nemesis",
       "mouse4aimers",
@@ -61502,8 +61503,7 @@
     ],
     "aliases": [
       "Magdalena Demska"
-    ],
-    "teamLogoUrl": "https://files.bo3.gg/uploads/team/21384/image/webp-373e467333444857400dec1d04d38606.webp"
+    ]
   },
   {
     "id": "history",
@@ -78517,7 +78517,7 @@
     },
     "nickname": "KiTKaT",
     "name": "Katharina Bauenmand",
-    "team": "Spray and Slay",
+    "team": "MASONIC NexGen",
     "nationality": "Denmark",
     "countryCode": "DK",
     "age": 22,
@@ -78525,13 +78525,14 @@
     "majorAppearances": 0,
     "majorWins": 0,
     "historicalTeams": [
+      "Spray and Slay",
       "Astralis Women",
       "Guild Esports"
     ],
     "aliases": [
       "Katharina Bauenmand"
     ],
-    "teamLogoUrl": "https://files.bo3.gg/uploads/team/19879/image/webp-a5dcb4d827d4aced28b02ac7c61223cc.webp",
+    "teamLogoUrl": "https://cdn-api.pandascore.co/images/team/image/137030/285px_masonic_2022_lightmode.png",
     "imageUrl": "https://files.bo3.gg/uploads/player/35999/image/webp-bdb8fee1a82414c834d1878552796250.webp"
   },
   {
