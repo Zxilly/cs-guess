@@ -431,5 +431,132 @@
       }
     ],
     "basis": "FACEIT's own account API identifies the imported e96c714b UUID as swirn with CS2 Steam ID 76561199094651964, not tired73. The ac784f9e UUID has CS2 Steam ID 76561198874893271, exactly matching tired73's existing stable Steam identity; its current handle nxstep67 is not used as the identity proof. Replace only this disproven FACEIT association, preserve the canonical/public IDs and original provider evidence, and prevent stale refetches from restoring it. Verified 2026-10-26."
+  },
+  {
+    "player": {
+      "source": "liquipedia",
+      "external_id": "Krad"
+    },
+    "overrides": {
+      "current_team_departures": [
+        {
+          "team": {
+            "source": "liquipedia",
+            "external_id": "DEPO"
+          },
+          "ended_on": "2026-11-23",
+          "reviewed_on": "2026-11-30"
+        },
+        {
+          "team": {
+            "source": "bo3",
+            "external_id": "24855"
+          },
+          "ended_on": "2026-11-27",
+          "reviewed_on": "2026-11-30"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "url": "https://astralesports.gg/a-new-chapter-begins",
+        "supports": [
+          "current_team",
+          "current_team_departure"
+        ]
+      },
+      {
+        "url": "https://www.hltv.org/player/12027/krad",
+        "supports": [
+          "current_team",
+          "current_team_departure"
+        ]
+      },
+      {
+        "url": "https://www.hltv.org/team/12536/depo",
+        "supports": [
+          "current_team_departure"
+        ]
+      }
+    ],
+    "basis": "ASTRAL announced signing Vladislav Kravchenko, and HLTV confirms his current roster and DEPO departure on 2026-11-23. Use 2026-11-27 (the dated ASTRAL stint in the snapshot, corroborated by the transfer timeline) as the supersession cutoff for the stale Butterfly current claim, not as a claim about the date of his last match there. Preserve team history and any independently verified later rejoin."
+  },
+  {
+    "player": {
+      "source": "liquipedia",
+      "external_id": "Hikomi"
+    },
+    "overrides": {
+      "current_team_departures": [
+        {
+          "team": {
+            "source": "liquipedia",
+            "external_id": "Peekaboo"
+          },
+          "ended_on": "2026-03-01",
+          "reviewed_on": "2026-11-30"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "url": "https://www.hltv.org/team/13393/peekaboo",
+        "supports": [
+          "current_team_departure"
+        ]
+      },
+      {
+        "url": "https://www.hltv.org/player/23451/hikomi",
+        "supports": [
+          "current_team"
+        ]
+      },
+      {
+        "url": "https://liquipedia.net/counterstrike/Let_Her_Cook",
+        "supports": [
+          "current_team"
+        ]
+      }
+    ],
+    "basis": "HLTV records Hikomi leaving Peekaboo on 2026-03-01 and no current team. Her later Let Her Cook stint also ended. Preserve verified history and an independently dated later rejoin, not the stale current claim."
+  },
+  {
+    "player": {
+      "source": "liquipedia",
+      "external_id": "KiTKaT"
+    },
+    "overrides": {
+      "current_team_departures": [
+        {
+          "team": {
+            "source": "liquipedia",
+            "external_id": "Spray and Slay"
+          },
+          "ended_on": "2026-04-14",
+          "reviewed_on": "2026-11-30"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "url": "https://www.hltv.org/team/13187/spray-and-slay",
+        "supports": [
+          "current_team_departure"
+        ]
+      },
+      {
+        "url": "https://bo3.gg/players/kitkat",
+        "supports": [
+          "current_team"
+        ]
+      },
+      {
+        "url": "https://escharts.com/players/kitkat-denmark",
+        "supports": [
+          "current_team"
+        ]
+      }
+    ],
+    "basis": "HLTV records the Spray and Slay departure on 2025-07-10. BO3 transfer history and Esports Charts both identify 2026-04-14 as the MASONIC NexGen start. Use that date as the cutoff for the stale Spray and Slay entry falsely stamped with that same date, not as the date of departure. Preserve a genuinely later reviewed rejoin."
   }
 ]
