@@ -564,3 +564,12 @@ def test_duplicate_major_appearance_in_legacy_and_template_forms_is_counted_once
     }}"""
     assert len(parse_major_player_database(legacy)) == 1
     assert parse_major_player_database(legacy + newer) == parse_major_player_database(legacy)
+
+
+def test_numbered_major_player_uses_mediawiki_title_case_for_unlinked_nickname():
+    rows = parse_major_player_database(
+        "{{MajorsPlayerDBTable|p1=robo|p1event1=[[Example]]"
+        "|p1event1date=2026-01-01|p1event1filtercategories=cs2}}"
+    )
+    assert rows[0]["player_nickname"] == "robo"
+    assert rows[0]["player_external_id"] == "Robo"

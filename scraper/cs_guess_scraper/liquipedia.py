@@ -607,10 +607,12 @@ def _parse_major_table_templates(wikitext: str) -> list[dict[str, object]]:
             starts_on, _ = _partial_date(fields.get(field + "date", ""))
             categories = _clean_markup(fields.get(field + "filtercategories", ""))
             game_title = _major_game_title(categories)
+            # MediaWiki implicitly uppercases only the initial character
+            # of an unpiped player title (robo -> Robo, distinct from ROBO).
+            link = _clean_markup(fields.get(player + "link", ""))
+            player_title = link or nickname[:1].upper() + nickname[1:]
             row: dict[str, object] = {
-                "player_external_id": (
-                    _clean_markup(fields.get(player + "link", "")) or nickname
-                ),
+                "player_external_id": player_title,
                 "player_nickname": nickname,
                 "player_country": _clean_markup(fields.get(player + "flag", "")) or None,
                 "event_external_id": event_id,
