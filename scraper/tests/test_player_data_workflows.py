@@ -62,3 +62,21 @@ def test_requested_major_ingest_must_pass_before_snapshot_and_review_pr():
     assert "$major.major_rejected_rows == 0" in guard
     assert "exit 1" in guard
     assert "- name: Publish candidate snapshot to GHCR" in later
+
+
+def test_candidate_promotion_push_paths_require_a_data_change():
+    workflow = (ROOT / ".github/workflows/review-player-data.yml").read_text(
+        encoding="utf-8"
+    )
+    pull_request, push = workflow.split("  push:", 1)
+    push = push.split("\npermissions:", 1)[0]
+    assert "scraper/player-data-candidate.json" in push
+    assert "src/data/players.generated.json" in push
+    assert "scraper/reviewed-*.json" in push
+    for path in (
+        "scraper/cs_guess_scraper/store.py",
+        "scraper/cs_guess_scraper/pipeline.py",
+        ".github/workflows/review-player-data.yml",
+    ):
+        assert path in pull_request
+        assert path not in push

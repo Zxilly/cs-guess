@@ -17,12 +17,9 @@ on:
   push:
     branches:
       - main
+    # A scraper code merge must not re-promote a previously committed snapshot.
+    # Code changes still replay the catalog on the pull_request path above.
     paths:
-      - .github/workflows/review-player-data.yml
-      - scraper/cs_guess_scraper/cli.py
-      - scraper/cs_guess_scraper/app_catalog.py
-      - scraper/cs_guess_scraper/pipeline.py
-      - scraper/cs_guess_scraper/store.py
       - scraper/player-data-candidate.json
       - scraper/*.reviewed.json
       - scraper/reviewed-*.json

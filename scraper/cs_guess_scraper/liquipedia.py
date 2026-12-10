@@ -621,6 +621,7 @@ def _parse_major_table_templates(wikitext: str) -> list[dict[str, object]]:
                 "starts_on": starts_on,
                 "team_external_id": team or None,
                 "team_name": team or None,
+                "team_name_is_source_alias": True,
                 "participation_kind": "participant",
                 "placement": _clean_markup(fields.get(field + "place", "")) or None,
                 "stage_reached": None,

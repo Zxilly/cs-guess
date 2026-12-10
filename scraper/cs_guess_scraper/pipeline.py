@@ -124,6 +124,8 @@ def group_liquipedia_major_records(
                 "external_id": str(team_external_id),
                 "name": str(team_name),
             }
+            if row.get("team_name_is_source_alias"):
+                appearance["team"]["name_is_source_alias"] = True
         event["appearances"].append(appearance)
     return list(events.values()), rejected
 
