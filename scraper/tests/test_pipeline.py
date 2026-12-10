@@ -710,3 +710,55 @@ def test_sync_corrects_restored_snapshot_before_another_player_import(tmp_path):
         assert store.resolve_player_id("faceit", bad) == other
         assert store.resolve_player_id("faceit", good) == target
         assert store.audit(target)["player"]["full_name"] == "Reviewed Person"
+
+
+def test_numbered_major_team_aliases_do_not_replace_existing_team_names(tmp_path):
+    from cs_guess_scraper.liquipedia import parse_major_player_database
+
+    rows = parse_major_player_database("""
+    {{MajorsPlayerDBTable
+     |p1=Example
+     |p1event1=[[Example/2026/First|First Major]]
+     |p1event1team=fixture club
+     |p1event1date=2026-01-01
+     |p1event1filtercategories=cs2
+     |p1event2=[[Example/2026/Second|Second Major]]
+     |p1event2team=new club
+     |p1event2date=2026-05-01
+     |p1event2filtercategories=cs2
+    }}
+    """)
+    events, rejected = group_liquipedia_major_records(rows)
+    assert rejected == 0
+    with PlayerStore(tmp_path / "players.sqlite3", schema_path=SCHEMA_PATH) as store:
+        store.upsert_source_player("liquipedia", {
+            "external_id": "Example",
+            "nickname": "Example",
+            "current_team": {"external_id": "Fixture_Club", "name": "Fixture Club"},
+        }, {"fetched_at": "2026-07-01T00:00:00Z"})
+
+        result = store.upsert_major_records(
+            "liquipedia", events, {"fetched_at": "2026-07-02T00:00:00Z"}
+        )
+        store.merge_all()
+        assert result["appearances"] == 2
+        fixtures = store.connection.execute(
+            "SELECT team_id FROM team_source_ids WHERE external_id IN "
+            "('Fixture_Club', 'fixture club')"
+        ).fetchall()
+        assert len(fixtures) == 2
+        assert len({row["team_id"] for row in fixtures}) == 1
+        names = store.connection.execute(
+            "SELECT canonical_name FROM teams ORDER BY canonical_name"
+        ).fetchall()
+        assert [row["canonical_name"] for row in names] == ["Fixture Club", "new club"]
+
+        store.upsert_source_player("liquipedia", {
+            "external_id": "Example",
+            "nickname": "Example",
+            "current_team": {"external_id": "new club", "name": "New Club Esports"},
+        }, {"fetched_at": "2026-07-03T00:00:00Z"})
+        store.merge_all()
+        assert store.connection.execute(
+            "SELECT canonical_name FROM teams WHERE canonical_name = 'New Club Esports'"
+        ).fetchone() is not None

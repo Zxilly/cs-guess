@@ -2208,7 +2208,12 @@ class PlayerStore:
         team_id = appearance.get("team_id")
         team = appearance.get("team")
         if team_id is None and isinstance(team, Mapping):
-            team_id = self._upsert_team(source, team, fetched_at=fetched_at)
+            team_id = self._upsert_team(
+                source,
+                team,
+                fetched_at=fetched_at,
+                name_is_source_alias=bool(team.get("name_is_source_alias")),
+            )
         if team_id is None and appearance.get("team_external_id") is not None:
             team_source = str(appearance.get("team_source") or source)
             row = self.connection.execute(
@@ -4347,6 +4352,7 @@ class PlayerStore:
         team: Mapping[str, Any],
         *,
         fetched_at: str,
+        name_is_source_alias: bool = False,
     ) -> str:
         external_id = self._team_external_id(team)
         name = str(team.get("name") or team.get("canonical_name") or "").strip()
@@ -4411,7 +4417,9 @@ class PlayerStore:
         )
         if is_new:
             fields = {
-                "canonical_name": name,
+                # A Major table's template alias can identify a team, but it
+                # must not override a display name furnished by a real source.
+                "canonical_name": None if name_is_source_alias else name,
                 "short_name": team.get("short_name") or team.get("acronym"),
                 "country_code": normalize_country_code(team.get("country_code")),
                 "logo_url": team.get("logo_url") or team.get("image_url"),
