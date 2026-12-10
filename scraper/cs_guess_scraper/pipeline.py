@@ -328,13 +328,17 @@ def sync_liquipedia(
             major_page = client.fetch_major_player_database()
             major_wikitext = str(major_page.get("wikitext") or "")
             major_rows = parse_major_player_database(major_wikitext)
+            if not major_rows:
+                raise ValueError("Liquipedia Major import parsed zero rows")
+            events, rejected = group_liquipedia_major_records(major_rows)
+            if not events:
+                raise ValueError("Liquipedia Major import produced zero valid events")
             supplemental = supplement_liquipedia_major_players(
                 store,
                 client,
                 major_rows,
                 case_distinct_titles=case_distinct_major_titles,
             )
-            events, rejected = group_liquipedia_major_records(major_rows)
             major_result = store.upsert_major_records(
                 "liquipedia",
                 events,
@@ -345,6 +349,9 @@ def sync_liquipedia(
                     ).hexdigest(),
                 },
             )
+            if not major_result["appearances"]:
+                raise ValueError("Liquipedia Major import linked zero player appearances")
+            stats["major_source_revision"] = major_page.get("revid")
             stats["major_rows"] = len(major_rows)
             stats["major_events"] = major_result["events"]
             stats["major_appearances"] = major_result["appearances"]

@@ -1,6 +1,8 @@
 import json
 from pathlib import Path
 
+import pytest
+
 from cs_guess_scraper.pipeline import (
     group_liquipedia_major_records,
     run_sync,
@@ -205,6 +207,7 @@ def test_run_sync_uses_real_store_merges_sources_and_writes_auditable_report(
             store,
             liquipedia_client=FakeLiquipediaClient(),
             pandascore_client=FakePandaScoreClient(),
+            include_majors=False,
             output_path=output_path,
             catalog_output_path=catalog_path,
             catalog_metadata_output_path=catalog_metadata_path,
@@ -710,3 +713,58 @@ def test_sync_corrects_restored_snapshot_before_another_player_import(tmp_path):
         assert store.resolve_player_id("faceit", bad) == other
         assert store.resolve_player_id("faceit", good) == target
         assert store.audit(target)["player"]["full_name"] == "Reviewed Person"
+
+
+class MajorTemplateLiquipediaClient(FakeLiquipediaClient):
+    def __init__(self, wikitext):
+        self.wikitext = wikitext
+
+    def fetch_major_player_database(self):
+        return {"wikitext": self.wikitext, "revid": 321}
+
+    def iter_player_pages_by_titles(self, _):
+        return iter(())
+
+
+def _major_fixture(player="S1mple", date="2026-01-01"):
+    return (
+        "{{MajorsPlayerDBTable|p1=" + player
+        + "|p1event1=[[Example/2026/Major|Example Major]]"
+        + "|p1event1date=" + date
+        + "|p1event1filtercategories=cs2,top-16}}"
+    )
+
+
+def test_major_template_import_links_one_appearance_and_records_revision(tmp_path):
+    with PlayerStore(tmp_path / "players.sqlite3", schema_path=SCHEMA_PATH) as store:
+        stats = sync_liquipedia(
+            store, MajorTemplateLiquipediaClient(_major_fixture())
+        )
+        assert stats["major_source_revision"] == 321
+        assert stats["major_rows"] == stats["major_events"] == stats["major_appearances"] == 1
+        store.merge_all()
+        assert store.export_game_records()[0]["majorAppearances"] == 1
+
+
+@pytest.mark.parametrize(
+    ("wikitext", "reason"),
+    [
+        ("unexpected page format", "zero rows"),
+        (_major_fixture(date=""), "zero valid events"),
+        (_major_fixture(player="Unlinked"), "zero player appearances"),
+    ],
+)
+def test_empty_major_import_aborts_before_catalog_export(tmp_path, wikitext, reason):
+    output = tmp_path / "catalog.json"
+    output.write_text("previous catalog")
+    with PlayerStore(tmp_path / "players.sqlite3", schema_path=SCHEMA_PATH) as store:
+        with pytest.raises(ValueError, match=reason):
+            run_sync(
+                store,
+                liquipedia_client=MajorTemplateLiquipediaClient(wikitext),
+                catalog_output_path=output,
+            )
+        assert store.connection.execute(
+            "SELECT status FROM ingestion_runs WHERE source = 'liquipedia'"
+        ).fetchone()["status"] == "failed"
+    assert output.read_text() == "previous catalog"
