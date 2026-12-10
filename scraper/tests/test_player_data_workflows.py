@@ -46,3 +46,19 @@ def test_candidate_review_replays_decisions_without_refetching_providers():
     assert "scraper/data/cs_guess.sqlite" in artifact_step
     assert "scraper/data/players.game.json" in artifact_step
     assert "src/data/players.generated.json" in artifact_step
+
+
+def test_requested_major_ingest_must_pass_before_snapshot_and_review_pr():
+    workflow = (ROOT / ".github/workflows/refresh-player-data.yml").read_text(
+        encoding="utf-8"
+    )
+    guard, later = workflow.split("- name: Verify requested Major import", 1)[1].split(
+        "- name: Collect data quality", 1
+    )
+    assert "inputs.source == 'liquipedia'" in guard
+    assert "!inputs.skip_majors" in guard
+    for metric in ("major_rows", "major_events", "major_appearances"):
+        assert f"($major.{metric} // 0) > 0" in guard
+    assert "$major.major_rejected_rows == 0" in guard
+    assert "exit 1" in guard
+    assert "- name: Publish candidate snapshot to GHCR" in later

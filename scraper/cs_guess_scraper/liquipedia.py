@@ -573,9 +573,97 @@ def parse_player_page(title: str, wikitext: str) -> dict[str, object]:
     return result
 
 
-def parse_major_player_database(wikitext: str) -> list[dict[str, object]]:
-    """Return one source-neutral record for every player/Major table row."""
+_MAJOR_GAME_TITLES = frozenset({"csgo", "cs2"})
 
+
+def _major_game_title(categories: str) -> str | None:
+    titles = _MAJOR_GAME_TITLES.intersection(
+        item.strip().casefold() for item in categories.split(",")
+    )
+    return next(iter(titles)) if len(titles) == 1 else None
+
+
+def _parse_major_table_templates(wikitext: str) -> list[dict[str, object]]:
+    records: list[dict[str, object]] = []
+    # Templates group data by country, so peer rows for one event may occur
+    # in different templates. Only infer an omitted category from consensus.
+    titles: dict[tuple[str, str | None], set[str]] = {}
+    missing_title: list[tuple[dict[str, object], tuple[str, str | None]]] = []
+    for _, template in _iter_templates(wikitext, "MajorsPlayerDBTable"):
+        fields = _template_parameters(template)
+        for field, value in fields.items():
+            match = re.fullmatch(r"(p[1-9]\d*)event[1-9]\d*", field)
+            if match is None or not value.strip():
+                continue
+            player = match.group(1)
+            nickname = _clean_markup(fields.get(player, ""))
+            event = re.fullmatch(r"\[\[([^]|]+)(?:\|([^]]+))?\]\]", value.strip())
+            if event is None:
+                event_id = event_name = ""
+            else:
+                event_id = unescape(event.group(1).strip())
+                event_name = unescape(_clean_markup(event.group(2) or event_id))
+            team = unescape(_clean_markup(fields.get(field + "team", "")))
+            starts_on, _ = _partial_date(fields.get(field + "date", ""))
+            categories = _clean_markup(fields.get(field + "filtercategories", ""))
+            game_title = _major_game_title(categories)
+            # MediaWiki implicitly uppercases only the initial character
+            # of an unpiped player title (robo -> Robo, distinct from ROBO).
+            link = _clean_markup(fields.get(player + "link", ""))
+            player_title = link or nickname[:1].upper() + nickname[1:]
+            row: dict[str, object] = {
+                "player_external_id": player_title,
+                "player_nickname": nickname,
+                "player_country": _clean_markup(fields.get(player + "flag", "")) or None,
+                "event_external_id": event_id,
+                "event_name": event_name,
+                "game_title": game_title,
+                "starts_on": starts_on,
+                "team_external_id": team or None,
+                "team_name": team or None,
+                "participation_kind": "participant",
+                "placement": _clean_markup(fields.get(field + "place", "")) or None,
+                "stage_reached": None,
+                "counts_toward_total": True,
+            }
+            records.append(row)
+            key = (event_id, starts_on)
+            if game_title:
+                titles.setdefault(key, set()).add(game_title)
+            elif not categories:
+                missing_title.append((row, key))
+    for row, key in missing_title:
+        candidates = titles.get(key, set())
+        if len(candidates) == 1:
+            row["game_title"] = next(iter(candidates))
+    return records
+
+
+def parse_major_player_database(wikitext: str) -> list[dict[str, object]]:
+    """Read legacy inline rows and numbered MajorsPlayerDBTable templates."""
+    wikitext = re.sub(r"<!--.*?-->", "", wikitext, flags=re.DOTALL)
+    rows = _parse_inline_major_rows(wikitext)
+    rows.extend(_parse_major_table_templates(wikitext))
+
+    # Keep distinct team links for review, but don't import the same appearance
+    # twice when the page contains both formats or repeats an identical row.
+    seen: set[tuple[str, ...]] = set()
+    result: list[dict[str, object]] = []
+    for row in rows:
+        key = tuple(
+            str(row[field]).replace("_", " ")
+            for field in (
+                "player_external_id", "event_external_id", "game_title",
+                "starts_on", "team_external_id",
+            )
+        )
+        if key not in seen:
+            seen.add(key)
+            result.append(row)
+    return result
+
+
+def _parse_inline_major_rows(wikitext: str) -> list[dict[str, object]]:
     records: list[dict[str, object]] = []
     current_player: dict[str, str] | None = None
     pending_game_title: str | None = None

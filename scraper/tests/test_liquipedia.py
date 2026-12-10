@@ -514,3 +514,62 @@ def test_parse_major_database_returns_one_auditable_record_per_appearance():
     )
     assert appearances[-1]["game_title"] == "cs2"
     assert appearances[-1]["starts_on"] == "2026-06-02"
+
+
+def test_major_numbered_tables_preserve_links_and_infer_omitted_game_title():
+    wikitext = """
+    <!-- {{MajorsPlayerDBTable|p1=Fake|p1event1=[[Fake]]}} -->
+    {{MajorsPlayerDBTable
+    |text={{sort|EU|Europe}}
+    |p8event12team=fixture club
+    |p8event12date=2026-01-01
+    |p8event12=[[Example/2026/Major|Example &amp; Friends]]
+    |p8=SameName
+    |p8link=SameName (First)
+    |p8flag=gb
+    |p8event12place=
+    |p9event7=
+    }}
+    {{MajorsPlayerDBTable
+    |p2=SameName
+    |p2link=SameName (Second)
+    |p2event3=[[Example/2026/Major|Example &amp; Friends]]
+    |p2event3date=2026-01-01
+    |p2event3filtercategories=CS2, top-16
+    |p2event3place=1
+    }}
+    """
+    a, b = parse_major_player_database(wikitext)
+    assert a["player_external_id"] == "SameName (First)"
+    assert b["player_external_id"] == "SameName (Second)"
+    assert a["event_external_id"] == "Example/2026/Major"
+    assert a["event_name"] == "Example & Friends"
+    assert a["game_title"] == b["game_title"] == "cs2"
+    assert a["starts_on"] == "2026-01-01"
+    assert a["team_external_id"] == "fixture club"
+    assert a["placement"] is None
+    assert b["placement"] == "1"
+
+
+def test_duplicate_major_appearance_in_legacy_and_template_forms_is_counted_once():
+    legacy = """! {{Player|Example|link=Example (Player)}}
+|- data-filter-group="major-players-filters" data-filter-categories="csgo,top-16"
+|[[Example/2026/Major|Example Major]] || {{TeamPart|example club|2026-01-01}}
+"""
+    newer = """{{MajorsPlayerDBTable
+    |p1=Example|p1link=Example (Player)
+    |p1event1=[[Example/2026/Major|Example Major]]
+    |p1event1team=example club|p1event1date=2026-01-01
+    |p1event1filtercategories=csgo,top-16
+    }}"""
+    assert len(parse_major_player_database(legacy)) == 1
+    assert parse_major_player_database(legacy + newer) == parse_major_player_database(legacy)
+
+
+def test_numbered_major_player_uses_mediawiki_title_case_for_unlinked_nickname():
+    rows = parse_major_player_database(
+        "{{MajorsPlayerDBTable|p1=robo|p1event1=[[Example]]"
+        "|p1event1date=2026-01-01|p1event1filtercategories=cs2}}"
+    )
+    assert rows[0]["player_nickname"] == "robo"
+    assert rows[0]["player_external_id"] == "Robo"

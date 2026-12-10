@@ -139,6 +139,21 @@ jobs:
           fi
           uv run --project scraper --frozen cs-guess-scraper "${args[@]}"
 
+      - name: Verify requested Major import
+        if: ${{ (inputs.source == '' || inputs.source == 'all' || inputs.source == 'liquipedia') && !inputs.skip_majors }}
+        shell: bash
+        run: |
+          if ! jq -e '
+            .sources.liquipedia as $major |
+            ($major.major_rows // 0) > 0 and
+            ($major.major_events // 0) > 0 and
+            ($major.major_appearances // 0) > 0 and
+            $major.major_rejected_rows == 0
+          ' scraper/data/sync-report.json >/dev/null; then
+            echo "::error title=Major import incomplete::Expected parsed rows, valid events, and linked appearances without rejected Major rows. No snapshot was published."
+            exit 1
+          fi
+
       - name: Collect data quality
         id: quality
         shell: bash
