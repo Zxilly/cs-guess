@@ -287,10 +287,10 @@
       },
       "overrides": {
         "participation_kind": "participant",
-        "counts_toward_total": true
+        "counts_toward_total": false
       },
-      "basis": "Liquipedia's event participant roster lists Sterling as one of the five Grayhound players.",
-      "source_url": "https://liquipedia.net/counterstrike/StarLadder/2019/Major"
+      "basis": "StarLadder confirms Sico took Sterling's roster spot ahead of the Berlin Major; keep the historical source appearance but do not count it.",
+      "source_url": "https://starladder.com/en/news/facts-about-the-participants-of-starladder-major-berlin-2019-the-new-challengers-stage"
     },
     {
       "major": {

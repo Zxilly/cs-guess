@@ -10,5 +10,17 @@
     },
     "basis": "Falcons defeated FURIA 3-0 in the grand final.",
     "source_url": "https://www.hltv.org/events/8301/iem-cologne-major-2026"
+  },
+  {
+    "major": {
+      "source": "liquipedia",
+      "external_id": "PGL/2026/Singapore"
+    },
+    "team": {
+      "source": "liquipedia",
+      "external_id": "furia"
+    },
+    "basis": "FURIA defeated Natus Vincere 3–1 in the grand final; the five verified players were yuurih, molodoy, YEKINDAR, FalleN, and KSCERATO.",
+    "source_url": "https://www.hltv.org/matches/2400796/natus-vincere-vs-furia-pgl-major-singapore-2026"
   }
 ]
