@@ -1816,7 +1816,7 @@
     "aliases": [
       "Abigail Deters"
     ],
-    "teamLogoUrl": "https://cdn-api.pandascore.co/images/team/image/135458/167px_lotus_cs2_allmode.png"
+    "teamLogoUrl": "https://files.bo3.gg/uploads/team/10160/image/webp-bf688846460b37a7ce8b2110db6bdd8a.webp"
   },
   {
     "id": "abe",
@@ -16244,7 +16244,7 @@
     },
     "nickname": "Bloody",
     "name": "Zain Talha",
-    "team": "Alter Ego",
+    "team": "无队伍",
     "nationality": "Pakistan",
     "countryCode": "PK",
     "age": 21,
@@ -16252,13 +16252,13 @@
     "majorAppearances": 0,
     "majorWins": 0,
     "historicalTeams": [
+      "Alter Ego",
       "Legion",
       "st4rboys"
     ],
     "aliases": [
       "زین طلحہ"
-    ],
-    "teamLogoUrl": "https://files.bo3.gg/uploads/team/4170/image/webp-5286adf6a88fa070ea8c355e5adbe22e.webp"
+    ]
   },
   {
     "id": "bloodyelf",
@@ -44378,7 +44378,7 @@
     },
     "nickname": "ERSIN",
     "name": "Ersin Chiriac",
-    "team": "Balkan Outlaws",
+    "team": "Aimclub",
     "nationality": "Romania",
     "countryCode": "RO",
     "age": 24,
@@ -44386,7 +44386,6 @@
     "majorAppearances": 0,
     "majorWins": 0,
     "historicalTeams": [
-      "Aimclub",
       "BASEMENT BOYS",
       "ROYALS",
       "Chetz Esports",
@@ -44399,6 +44398,7 @@
     "aliases": [
       "Ersin Chiriac"
     ],
+    "teamLogoUrl": "https://files.bo3.gg/uploads/team/10014/image/webp-24dab649d975d1c5afb792867c9538db.webp",
     "imageUrl": "https://files.bo3.gg/uploads/player/32529/image/webp-f9fc2ed50806d636812d2cfac49b3fee.webp"
   },
   {
@@ -45818,7 +45818,7 @@
       "Серж Чарняўскі"
     ],
     "teamLogoUrl": "https://files.bo3.gg/uploads/team/24682/image/webp-3488009f45ac34f189c8b64df662c821.webp",
-    "imageUrl": "https://files.bo3.gg/uploads/player/31448/image/webp-248e2f50ea9dc6527f20bb2620758360.webp"
+    "imageUrl": "https://files.bo3.gg/uploads/player/31448/image/webp-4e23ba41836d928acc2c16860f8054e6.webp"
   },
   {
     "id": "f1redup",
@@ -59736,6 +59736,10 @@
       "canonicalId": "player_59489baed2554834a5d390a97f3128eb",
       "sourceIds": [
         {
+          "source": "bo3",
+          "externalId": "50672"
+        },
+        {
           "source": "faceit",
           "externalId": "66885f8c-ae47-48c0-9244-c82bb2289c0c"
         },
@@ -59772,7 +59776,9 @@
     ],
     "aliases": [
       "Cüneyd Baş"
-    ]
+    ],
+    "teamLogoUrl": "https://files.bo3.gg/uploads/team/9728/image/webp-01f6227159c84121c70028d256b9f43b.webp",
+    "imageUrl": "https://files.bo3.gg/uploads/player/50672/image/webp-c42741d806da7e80b33544c60fab000c.webp"
   },
   {
     "id": "hatz",
@@ -88322,7 +88328,7 @@
     },
     "nickname": "ltz",
     "name": "João Bonetti",
-    "team": "Fluxo",
+    "team": "无队伍",
     "nationality": "Brazil",
     "countryCode": "BR",
     "age": 21,
@@ -88340,7 +88346,6 @@
     "aliases": [
       "João Bonetti"
     ],
-    "teamLogoUrl": "https://files.bo3.gg/uploads/team/3661/image/webp-1f824a59bba7c1eb424cabcdbd6dec6c.webp",
     "imageUrl": "https://files.bo3.gg/uploads/player/38765/image/webp-9d960ed5facc0aadbad5b220abfc468a.webp"
   },
   {
@@ -100744,7 +100749,8 @@
     "aliases": [
       "Кирилл Логинов"
     ],
-    "teamLogoUrl": "https://files.bo3.gg/uploads/team/24682/image/webp-3488009f45ac34f189c8b64df662c821.webp"
+    "teamLogoUrl": "https://files.bo3.gg/uploads/team/24682/image/webp-3488009f45ac34f189c8b64df662c821.webp",
+    "imageUrl": "https://files.bo3.gg/uploads/player/24677/image/webp-28aed03af340ce4cf2ec94f38c35c44f.webp"
   },
   {
     "id": "moxie",
@@ -135342,6 +135348,7 @@
     "majorAppearances": 0,
     "majorWins": 0,
     "historicalTeams": [
+      "TrafficPills Esports",
       "Zorka"
     ],
     "aliases": [
@@ -139673,7 +139680,7 @@
     },
     "nickname": "sk1tt",
     "name": "Szymon Rogoziński",
-    "team": "overTIME",
+    "team": "KOMANDA",
     "nationality": "Poland",
     "countryCode": "PL",
     "age": 23,
@@ -150398,7 +150405,7 @@
     },
     "nickname": "t3ns1on",
     "name": "Danyil Kashura",
-    "team": "Spray and Slay",
+    "team": "TravaMonaco",
     "nationality": "Ukraine",
     "countryCode": "UA",
     "age": 22,
@@ -150413,8 +150420,7 @@
     "aliases": [
       "Даниїл Кашура"
     ],
-    "teamLogoUrl": "https://files.bo3.gg/uploads/team/19879/image/webp-a5dcb4d827d4aced28b02ac7c61223cc.webp",
-    "imageUrl": "https://files.bo3.gg/uploads/player/33339/image/webp-ad2c0cde3f812e2d5cf8631b742d0081.webp"
+    "imageUrl": "https://files.bo3.gg/uploads/player/33339/image/webp-561034206317c01d072ba36a16650453.webp"
   },
   {
     "id": "t3rry",
@@ -166903,7 +166909,7 @@
     },
     "nickname": "xdENiSZERA",
     "name": "Denis Sklenin",
-    "team": "HaZe",
+    "team": "Haze",
     "nationality": "Russian Federation",
     "countryCode": "RU",
     "age": 24,
@@ -166920,7 +166926,7 @@
     "aliases": [
       "Денис Скленин"
     ],
-    "imageUrl": "https://files.bo3.gg/uploads/player/35900/image/webp-a266dfe95dc32988d03910ea02544f3e.webp"
+    "imageUrl": "https://files.bo3.gg/uploads/player/35900/image/webp-adc2c4bcce8fd1b14840a1e4ad9e04f4.webp"
   },
   {
     "id": "xeedo",
@@ -175648,7 +175654,7 @@
     },
     "nickname": "Zy88",
     "name": "Xia Zhiyu",
-    "team": "无队伍",
+    "team": "Beast Gaming",
     "nationality": "China",
     "countryCode": "CN",
     "age": 25,
