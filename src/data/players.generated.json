@@ -151536,8 +151536,16 @@
       "canonicalId": "player_516e9f732a234257b4ca428018dd8f0d",
       "sourceIds": [
         {
+          "source": "hltv",
+          "externalId": "23636"
+        },
+        {
           "source": "liquipedia",
           "externalId": "Takanashi"
+        },
+        {
+          "source": "pandascore",
+          "externalId": "46022"
         }
       ]
     },

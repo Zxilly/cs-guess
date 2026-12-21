@@ -1414,5 +1414,23 @@
         "url": "https://liquipedia.net/counterstrike/HaZ"
       }
     ]
+  },
+  {
+    "survivor": {
+      "source": "liquipedia",
+      "external_id": "Takanashi"
+    },
+    "duplicate": {
+      "source": "pandascore",
+      "external_id": "46022"
+    },
+    "basis": "Both records identify Russian Lavked player takanashi; Maksim and Maxim Menshikov are transliteration variants. Preserve the Liquipedia-backed canonical ID and its verified date of birth.",
+    "evidence": [
+      {
+        "source": "hltv",
+        "external_id": "23636",
+        "url": "https://www.hltv.org/player/23636/takanashi"
+      }
+    ]
   }
 ]
