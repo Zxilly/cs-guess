@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "snapshot": "ghcr.io/zxilly/cs-guess-data@sha256:3e982e4d81de62beba53b71a496dc9d0d1846c4f6ccc36aaa7eb6daa2ff114e2",
-  "workflowUrl": "https://github.com/Zxilly/cs-guess/actions/runs/49369975214",
-  "runId": 49369975214,
+  "snapshot": "ghcr.io/zxilly/cs-guess-data@sha256:22cad628ede5501f6d921211125a511e58dac898fb0dae8b08e493aa554644bf",
+  "workflowUrl": "https://github.com/Zxilly/cs-guess/actions/runs/50781446813",
+  "runId": 50781446813,
   "runAttempt": 1,
-  "createdAt": "2026-12-14T21:10:18Z",
+  "createdAt": "2026-12-21T12:14:02Z",
   "quality": {
-    "passed": true,
-    "criticalIssues": 0,
-    "openConflicts": 0,
+    "passed": false,
+    "criticalIssues": 1,
+    "openConflicts": 2,
     "warnings": 4
   }
 }
