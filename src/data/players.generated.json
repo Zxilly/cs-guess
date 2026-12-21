@@ -547,7 +547,7 @@
     },
     "nickname": "1NSERT2",
     "name": "Dominik Gerencsér",
-    "team": "Honvéd Esport",
+    "team": "Aimclub",
     "nationality": "Hungary",
     "countryCode": "HU",
     "age": 23,
@@ -555,6 +555,7 @@
     "majorAppearances": 0,
     "majorWins": 0,
     "historicalTeams": [
+      "Honvéd Esport",
       "Hawks",
       "Budapest Five"
     ],
@@ -562,7 +563,7 @@
       "1NSERT",
       "Dominik Gerencsér"
     ],
-    "teamLogoUrl": "https://files.bo3.gg/uploads/team/1279/image/webp-3c074627cb6b34949794feae91d5591f.webp",
+    "teamLogoUrl": "https://files.bo3.gg/uploads/team/10014/image/webp-24dab649d975d1c5afb792867c9538db.webp",
     "imageUrl": "https://files.bo3.gg/uploads/player/31749/image/webp-8353f15173ba5cec207587380be5c04d.webp"
   },
   {
@@ -1047,6 +1048,7 @@
     "majorAppearances": 0,
     "majorWins": 0,
     "historicalTeams": [
+      "MASTER ONE",
       "OverKnight",
       "FULL SEND",
       "Marca Registrada",
@@ -1491,7 +1493,7 @@
     "team": "无队伍",
     "nationality": "China",
     "countryCode": "CN",
-    "age": 31,
+    "age": 32,
     "role": "AWPer",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -2258,7 +2260,7 @@
     "team": "FrostFire",
     "nationality": "Malaysia",
     "countryCode": "MY",
-    "age": 32,
+    "age": 33,
     "role": "Entry",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -3846,6 +3848,61 @@
     "imageUrl": "https://files.bo3.gg/uploads/player/29093/image/webp-c644a8ebfda6a04dae793d79a879e366.webp"
   },
   {
+    "id": "ag3ntk",
+    "catalogIdentity": {
+      "canonicalId": "player_d62ad1fba1e84f14bfa4d017584efa86",
+      "sourceIds": [
+        {
+          "source": "balldontlie",
+          "externalId": "5765"
+        },
+        {
+          "source": "bo3",
+          "externalId": "32549"
+        },
+        {
+          "source": "faceit",
+          "externalId": "caaa1a11-879a-476c-bedb-c815a227f2d4"
+        },
+        {
+          "source": "liquipedia",
+          "externalId": "Ag3NtK"
+        },
+        {
+          "source": "pandascore",
+          "externalId": "34931"
+        },
+        {
+          "source": "steam",
+          "externalId": "76561198378226439"
+        }
+      ]
+    },
+    "nickname": "Ag3NtK",
+    "name": "Javier Pedrajas Mendoza",
+    "team": "Korvax",
+    "nationality": "Spain",
+    "countryCode": "ES",
+    "age": 24,
+    "role": "Rifler",
+    "majorAppearances": 0,
+    "majorWins": 0,
+    "historicalTeams": [
+      "LOS GALACTICOS",
+      "AKA HERO",
+      "FALKE ESPORTS",
+      "Kazu's Store Bois",
+      "VivoGamerTeam",
+      "Souldazz"
+    ],
+    "aliases": [
+      "Ag3",
+      "Javier Pedrajas Mendoza"
+    ],
+    "teamLogoUrl": "https://files.bo3.gg/uploads/team/26047/image/webp-c9e3ccb62edbf187619853bf52fdf8fd.webp",
+    "imageUrl": "https://files.bo3.gg/uploads/player/32549/image/webp-6a27d808ae561e48f5253e8ed3bbd8c3.webp"
+  },
+  {
     "id": "agm",
     "catalogIdentity": {
       "canonicalId": "player_b7d3c40b771b460da28c1505a16ced97",
@@ -5070,7 +5127,7 @@
       "Pryde",
       "Kappa Bar",
       "00 Prospects",
-      "BRANDBERGEN SHOOTERS",
+      "Brandbergen Shooters",
       "4Elements Esports",
       "Fierce Esports",
       "Fnatic Academy",
@@ -5311,7 +5368,7 @@
     "team": "KOI",
     "nationality": "Spain",
     "countryCode": "ES",
-    "age": 30,
+    "age": 31,
     "role": "IGL",
     "majorAppearances": 1,
     "majorWins": 0,
@@ -6197,6 +6254,50 @@
     ]
   },
   {
+    "id": "alvin",
+    "catalogIdentity": {
+      "canonicalId": "player_eac655909fdb419984384cc147991a75",
+      "sourceIds": [
+        {
+          "source": "faceit",
+          "externalId": "b67b7540-44ce-4227-a722-2f49acb0a98a"
+        },
+        {
+          "source": "liquipedia",
+          "externalId": "Alvin"
+        },
+        {
+          "source": "steam",
+          "externalId": "76561198294067334"
+        }
+      ]
+    },
+    "nickname": "Alvin",
+    "name": "Alvin Bui",
+    "team": "FarmVille",
+    "nationality": "Viet Nam",
+    "countryCode": "VN",
+    "age": 24,
+    "role": "AWPer",
+    "majorAppearances": 0,
+    "majorWins": 0,
+    "historicalTeams": [
+      "Villainous",
+      "UYU",
+      "MunroPeek",
+      "Eros Black",
+      "Eros",
+      "Morning Light",
+      "Springroll",
+      "Northern Forces",
+      "LuxGaming Clan",
+      "Arial Arise"
+    ],
+    "aliases": [
+      "Alvin Bui"
+    ]
+  },
+  {
     "id": "alxc",
     "catalogIdentity": {
       "canonicalId": "player_1c524d2bda234c98bd1d734a35227d7b",
@@ -6702,6 +6803,7 @@
     "aliases": [
       "Andreas Brandt"
     ],
+    "teamLogoUrl": "https://files.bo3.gg/uploads/team/25932/image/webp-14a676d6748e64f9105c625892f43a89.webp",
     "imageUrl": "https://files.bo3.gg/uploads/player/36587/image/webp-bc71672fb2724064847630295c6c6a9b.webp"
   },
   {
@@ -7394,7 +7496,7 @@
     },
     "nickname": "Anlelele",
     "name": "Anton Huynh",
-    "team": "Sashi Esport",
+    "team": "Astralis",
     "nationality": "Viet Nam",
     "countryCode": "VN",
     "age": 26,
@@ -7402,6 +7504,7 @@
     "majorAppearances": 1,
     "majorWins": 0,
     "historicalTeams": [
+      "Sashi Esport",
       "ECSTATIC",
       "Sprout",
       "Espionage",
@@ -7415,7 +7518,7 @@
     "aliases": [
       "Anton Huynh"
     ],
-    "teamLogoUrl": "https://files.bo3.gg/uploads/team/3081/image/webp-30284259ba847f032d020e333791831e.webp",
+    "teamLogoUrl": "https://files.bo3.gg/uploads/team/794/image/webp-3c221c1ccd05db6a010e09d9f9f0e367.webp",
     "imageUrl": "https://files.bo3.gg/uploads/player/29232/image/webp-6a901f46879cd51d459863f5be42d645.webp"
   },
   {
@@ -8750,7 +8853,7 @@
     "team": "无队伍",
     "nationality": "Argentina",
     "countryCode": "AR",
-    "age": 31,
+    "age": 32,
     "role": "Rifler",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -8922,7 +9025,7 @@
       "Ядамын Ариунжаргал"
     ],
     "teamLogoUrl": "https://files.bo3.gg/uploads/team/23051/image/webp-b86177778e1d3054497e474ce64312bd.webp",
-    "imageUrl": "https://files.bo3.gg/uploads/player/33612/image/webp-28fe172b55cd30a7bbcce8b7564ce3c6.webp"
+    "imageUrl": "https://files.bo3.gg/uploads/player/33612/image/webp-f8933bac1b05857b8f4364e0ef510b05.webp"
   },
   {
     "id": "arken",
@@ -9828,7 +9931,7 @@
     "team": "Esport Berg",
     "nationality": "Germany",
     "countryCode": "DE",
-    "age": 23,
+    "age": 24,
     "role": "AWPer",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -10558,7 +10661,7 @@
       "myXMG Ladies",
       "Queens of Norway",
       "Lions eSportsKlubb Female",
-      "O+",
+      "Oplus",
       "Icy Phoenix"
     ],
     "aliases": [
@@ -11371,7 +11474,7 @@
     },
     "nickname": "ayaneuu",
     "name": "Anthony Scheuer",
-    "team": "Iowa Stormboar",
+    "team": "无队伍",
     "nationality": "United States",
     "countryCode": "US",
     "age": 23,
@@ -11379,6 +11482,8 @@
     "majorAppearances": 0,
     "majorWins": 0,
     "historicalTeams": [
+      "EMPIRE",
+      "Iowa Stormboar",
       "Team Aether",
       "Zomblers",
       "Villainous",
@@ -11390,7 +11495,6 @@
       "Ahmoar",
       "Anthony Scheuer"
     ],
-    "teamLogoUrl": "https://files.bo3.gg/uploads/team/24126/image/webp-6d12df36671ccd913c50f71109379083.webp",
     "imageUrl": "https://files.bo3.gg/uploads/player/70117/image/webp-9c3fb71286802672baec6936a6591875.webp"
   },
   {
@@ -11757,6 +11861,47 @@
     ],
     "teamLogoUrl": "https://files.bo3.gg/uploads/team/22009/image/webp-44ab6242fbaaccebd9b1d5eaa756366e.webp",
     "imageUrl": "https://files.bo3.gg/uploads/player/73018/image/webp-98d0268ad713adc744aa027eac7c9f8f.webp"
+  },
+  {
+    "id": "aze",
+    "catalogIdentity": {
+      "canonicalId": "player_cb71eda17f714651ac2c2e1743377d24",
+      "sourceIds": [
+        {
+          "source": "faceit",
+          "externalId": "c71b99ef-1147-4529-b0df-ebe1d743c04b"
+        },
+        {
+          "source": "liquipedia",
+          "externalId": "AZe"
+        },
+        {
+          "source": "pandascore",
+          "externalId": "63947"
+        },
+        {
+          "source": "steam",
+          "externalId": "76561198239495846"
+        }
+      ]
+    },
+    "nickname": "aZe",
+    "name": "Asim Khodzhaev",
+    "team": "BIG Academy",
+    "nationality": "Turkmenistan",
+    "countryCode": "TM",
+    "age": 20,
+    "role": "AWPer",
+    "majorAppearances": 0,
+    "majorWins": 0,
+    "historicalTeams": [
+      "Imperial Academy",
+      "Graz Gaming"
+    ],
+    "aliases": [
+      "Asym Hodjaýew"
+    ],
+    "teamLogoUrl": "https://files.bo3.gg/uploads/team/330/image/459d94b8d3fc0f96ef5d9cef5c6848cf.png"
   },
   {
     "id": "azidot",
@@ -12133,7 +12278,7 @@
     },
     "nickname": "b0bbzki",
     "name": "Linus Lundqvist",
-    "team": "Kappa Bar",
+    "team": "无队伍",
     "nationality": "Sweden",
     "countryCode": "SE",
     "age": 32,
@@ -12152,8 +12297,7 @@
     "aliases": [
       "bobbalainen",
       "Linus Lundqvist"
-    ],
-    "teamLogoUrl": "https://files.bo3.gg/uploads/team/1602/image/webp-ec70c016015fffbbf902ab35381c4360.webp"
+    ]
   },
   {
     "id": "b0denmaster",
@@ -13880,7 +14024,8 @@
     ],
     "aliases": [
       "Tobias Bekker"
-    ]
+    ],
+    "teamLogoUrl": "https://files.bo3.gg/uploads/team/25932/image/webp-14a676d6748e64f9105c625892f43a89.webp"
   },
   {
     "id": "belchonokk",
@@ -15099,7 +15244,7 @@
     "team": "无队伍",
     "nationality": "Brazil",
     "countryCode": "BR",
-    "age": 27,
+    "age": 28,
     "role": "Rifler",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -15194,7 +15339,7 @@
     },
     "nickname": "BK1",
     "name": "Nicolas Cespedes",
-    "team": "无队伍",
+    "team": "Argentina",
     "nationality": "Argentina",
     "countryCode": "AR",
     "age": 28,
@@ -15215,6 +15360,7 @@
       "BK1-",
       "Nicolas Cespedes"
     ],
+    "teamLogoUrl": "https://files.bo3.gg/uploads/team/5247/image/webp-a2ab0c3b04a846e03a1c4b180b69efa1.webp",
     "imageUrl": "https://cdn-api.pandascore.co/images/player/image/25446/boca_juniors_gaming_bk1_2023.png"
   },
   {
@@ -15735,7 +15881,7 @@
       "Team Queso",
       "Team Zero",
       "Giants Gaming",
-      "MAD Lions E.C.",
+      "MAD Lions Esports Club",
       "Baskonia eSports",
       "k1ck eSports.es",
       "Infinity eSports",
@@ -17484,7 +17630,7 @@
     "team": "BetBoom Team",
     "nationality": "Russian Federation",
     "countryCode": "RU",
-    "age": 27,
+    "age": 28,
     "role": "IGL",
     "majorAppearances": 11,
     "majorWins": 1,
@@ -18337,6 +18483,53 @@
       "Toby Barnes"
     ],
     "imageUrl": "https://files.bo3.gg/uploads/player/23788/image/webp-85a2a48994cd002277474a704d7fe01f.webp"
+  },
+  {
+    "id": "brain",
+    "catalogIdentity": {
+      "canonicalId": "player_f270c5c27517479b88111620a96451e5",
+      "sourceIds": [
+        {
+          "source": "faceit",
+          "externalId": "a9147ac0-cd1b-4ab8-a634-a3562d29dc13"
+        },
+        {
+          "source": "liquipedia",
+          "externalId": "Brain (Polish player)"
+        },
+        {
+          "source": "pandascore",
+          "externalId": "49143"
+        },
+        {
+          "source": "steam",
+          "externalId": "76561198124692673"
+        }
+      ]
+    },
+    "nickname": "Brain",
+    "name": "Oliwier Dychus",
+    "team": "Phantom Academy",
+    "nationality": "Poland",
+    "countryCode": "PL",
+    "age": 22,
+    "role": "AWPer",
+    "majorAppearances": 0,
+    "majorWins": 0,
+    "historicalTeams": [
+      "Phantom Esports Academy",
+      "brazylijski luz",
+      "Glitchtech Esports",
+      "Ungentium",
+      "GGP Clan",
+      "SCOU7 GANG",
+      "LODIS"
+    ],
+    "aliases": [
+      "Brain47",
+      "Oliwier Dychus"
+    ],
+    "teamLogoUrl": "https://files.bo3.gg/uploads/team/22009/image/webp-44ab6242fbaaccebd9b1d5eaa756366e.webp"
   },
   {
     "id": "bramz",
@@ -19296,7 +19489,7 @@
     "team": "STEP",
     "nationality": "Denmark",
     "countryCode": "DK",
-    "age": 24,
+    "age": 25,
     "role": "AWPer",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -20038,7 +20231,7 @@
     "team": "Morningstar",
     "nationality": "Kazakhstan",
     "countryCode": "KZ",
-    "age": 26,
+    "age": 27,
     "role": "IGL",
     "majorAppearances": 5,
     "majorWins": 0,
@@ -20393,7 +20586,7 @@
     },
     "nickname": "Bymas",
     "name": "Aurimas Pipiras",
-    "team": "无队伍",
+    "team": "Lithuania",
     "nationality": "Lithuania",
     "countryCode": "LT",
     "age": 23,
@@ -20412,6 +20605,7 @@
     "aliases": [
       "Aurimas Pipiras"
     ],
+    "teamLogoUrl": "https://files.bo3.gg/uploads/team/20996/image/webp-8fb91e2d751fa075c7c142d5962adca9.webp",
     "imageUrl": "https://cdn-api.pandascore.co/images/player/image/26144/600px_bymas___iem_cologne_2021.png"
   },
   {
@@ -20563,7 +20757,7 @@
     },
     "nickname": "Bååten",
     "name": "Linus Bååt Andersson",
-    "team": "Kappa Bar",
+    "team": "无队伍",
     "nationality": "Sweden",
     "countryCode": "SE",
     "age": 27,
@@ -20571,6 +20765,7 @@
     "majorAppearances": 0,
     "majorWins": 0,
     "historicalTeams": [
+      "Kappa Bar",
       "Chaos Esports Club",
       "x6tence Galaxy",
       "Japaleno",
@@ -20583,7 +20778,6 @@
       "Baaten",
       "Linus Bååt Andersson"
     ],
-    "teamLogoUrl": "https://files.bo3.gg/uploads/team/1602/image/webp-ec70c016015fffbbf902ab35381c4360.webp",
     "imageUrl": "https://cdn-api.pandascore.co/images/player/image/19022/baaten.png"
   },
   {
@@ -22731,7 +22925,7 @@
       "Jan Dyl"
     ],
     "teamLogoUrl": "https://files.bo3.gg/uploads/team/21062/image/webp-85ab7e3965b75e845d531ac6c096fbdb.webp",
-    "imageUrl": "https://files.bo3.gg/uploads/player/35966/image/webp-da2fc7ef79095651e0ad27b13840ea66.webp"
+    "imageUrl": "https://files.bo3.gg/uploads/player/35966/image/webp-a9c35237ff6f8c1464e75ca5c69f5065.webp"
   },
   {
     "id": "cekka",
@@ -24712,7 +24906,7 @@
     "team": "无队伍",
     "nationality": "Germany",
     "countryCode": "DE",
-    "age": 41,
+    "age": 42,
     "role": "Unknown",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -26518,7 +26712,7 @@
     },
     "nickname": "colorzz",
     "name": "Enes Yıldıran",
-    "team": "无队伍",
+    "team": "The Chosen Few",
     "nationality": "Türkiye",
     "countryCode": "TR",
     "age": 22,
@@ -26527,7 +26721,6 @@
     "majorWins": 0,
     "historicalTeams": [
       "Eternal Fire Academy",
-      "The Chosen Few",
       "SMOAD",
       "Eternal Fire",
       "Thunderbolts Gaming",
@@ -26535,7 +26728,8 @@
     ],
     "aliases": [
       "Enes Yıldıran"
-    ]
+    ],
+    "teamLogoUrl": "https://files.bo3.gg/uploads/team/3629/image/57e91c51d94c76a12811274c24dc1431.png"
   },
   {
     "id": "connor93",
@@ -26793,7 +26987,7 @@
     },
     "nickname": "consti",
     "name": "Kevin Yi",
-    "team": "SportsBetExpert",
+    "team": "EMPIRE",
     "nationality": "United States",
     "countryCode": "US",
     "age": 26,
@@ -26802,6 +26996,7 @@
     "majorWins": 0,
     "historicalTeams": [
       "Ludens Gecko",
+      "SportsBetExpert",
       "Life's A Game",
       "Vagrants",
       "Akimbo Esports",
@@ -26824,7 +27019,7 @@
     "aliases": [
       "Kevin Yi"
     ],
-    "teamLogoUrl": "https://files.bo3.gg/uploads/team/21550/image/webp-390c8d6d840faad43f69aea15e6c4802.webp",
+    "teamLogoUrl": "https://files.bo3.gg/uploads/team/331/image/webp-16f007cd66f125ba40652eb58b3b80a9.webp",
     "imageUrl": "https://files.bo3.gg/uploads/player/27456/image/webp-cbf8ad133a3bf2b36672b8f62039cc34.webp"
   },
   {
@@ -27355,7 +27550,7 @@
     "team": "无队伍",
     "nationality": "United States",
     "countryCode": "US",
-    "age": 28,
+    "age": 29,
     "role": "Unknown",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -28359,7 +28554,7 @@
     "team": "Fraud5",
     "nationality": "United Kingdom",
     "countryCode": "GB",
-    "age": 24,
+    "age": 25,
     "role": "Rifler",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -31334,6 +31529,7 @@
     "majorAppearances": 0,
     "majorWins": 0,
     "historicalTeams": [
+      "UOL FROX",
       "Wave Esports",
       "RED",
       "EPIC DUDES",
@@ -32642,7 +32838,7 @@
       "Iberian Family",
       "Caronte Gaming",
       "Wygers",
-      "MAD Lions E.C.",
+      "MAD Lions Esports Club",
       "Giants Gaming",
       "Team eu4ia",
       "Infinity eSports"
@@ -33465,7 +33661,7 @@
     },
     "nickname": "delle",
     "name": "Jonathan Ahlstedt",
-    "team": "无队伍",
+    "team": "Brandbergen Shooters",
     "nationality": "Sweden",
     "countryCode": "SE",
     "age": 21,
@@ -33487,6 +33683,7 @@
     "aliases": [
       "Jonathan Ahlstedt"
     ],
+    "teamLogoUrl": "https://files.bo3.gg/uploads/team/25769/image/webp-d47dffecef3cd419904956689e05b6b1.webp",
     "imageUrl": "https://files.bo3.gg/uploads/player/33656/image/webp-fb230f66635879ca34bb5771e2768630.webp"
   },
   {
@@ -36272,7 +36469,7 @@
     "team": "无队伍",
     "nationality": "Uruguay",
     "countryCode": "UY",
-    "age": 30,
+    "age": 31,
     "role": "AWPer",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -38241,7 +38438,8 @@
     "aliases": [
       "Johnathan Fox"
     ],
-    "teamLogoUrl": "https://files.bo3.gg/uploads/team/10083/image/webp-230df5bf6a5a74e10f529f793e360240.webp"
+    "teamLogoUrl": "https://files.bo3.gg/uploads/team/10083/image/webp-230df5bf6a5a74e10f529f793e360240.webp",
+    "imageUrl": "https://files.bo3.gg/uploads/player/29429/image/webp-e97b8bc6f786be13242c833310975bf0.webp"
   },
   {
     "id": "dosia",
@@ -38510,6 +38708,7 @@
     "aliases": [
       "Веселин Ангелов"
     ],
+    "teamLogoUrl": "https://files.bo3.gg/uploads/team/25135/image/webp-ad5c66a2c957825f2f3b0ba0c0bb6de5.webp",
     "imageUrl": "https://cdn-api.pandascore.co/images/player/image/24526/doublemagic_at_bge_stara_zagora.png"
   },
   {
@@ -38744,7 +38943,7 @@
     "team": "Hype Tech",
     "nationality": "Serbia",
     "countryCode": "RS",
-    "age": 26,
+    "age": 27,
     "role": "Rifler",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -38845,7 +39044,7 @@
     "majorWins": 0,
     "historicalTeams": [
       "Wygers",
-      "MAD Lions E.C.",
+      "MAD Lions Esports Club",
       "Movistar Riders",
       "KPI Gaming",
       "Newskill Infinity",
@@ -45696,7 +45895,7 @@
     "team": "无队伍",
     "nationality": "Brazil",
     "countryCode": "BR",
-    "age": 34,
+    "age": 35,
     "role": "AWPer",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -46741,7 +46940,7 @@
     "team": "无队伍",
     "nationality": "Belgium",
     "countryCode": "BE",
-    "age": 33,
+    "age": 34,
     "role": "Rifler",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -47546,7 +47745,7 @@
     "team": "Low Cortisol BR",
     "nationality": "Brazil",
     "countryCode": "BR",
-    "age": 29,
+    "age": 30,
     "role": "Entry",
     "majorAppearances": 7,
     "majorWins": 0,
@@ -48730,7 +48929,7 @@
     "team": "PARIVISION",
     "nationality": "Russian Federation",
     "countryCode": "RU",
-    "age": 25,
+    "age": 26,
     "role": "Rifler",
     "majorAppearances": 8,
     "majorWins": 1,
@@ -51260,7 +51459,7 @@
     },
     "nickname": "fr3nd",
     "name": "Sebastian Kuśmierz",
-    "team": "Wildcard",
+    "team": "PURE",
     "nationality": "Poland",
     "countryCode": "PL",
     "age": 24,
@@ -51268,7 +51467,7 @@
     "majorAppearances": 1,
     "majorWins": 0,
     "historicalTeams": [
-      "PURE",
+      "Wildcard",
       "KOLESIE",
       "Wildcard Academy",
       "ENTERPRISE esports",
@@ -51286,7 +51485,7 @@
     "aliases": [
       "Sebastian Kuśmierz"
     ],
-    "teamLogoUrl": "https://files.bo3.gg/uploads/team/6062/image/webp-e27c53242a4d463cf7dc9f32fc597462.webp",
+    "teamLogoUrl": "https://files.bo3.gg/uploads/team/23113/image/webp-ebe398eb0aa2a648fc6128e6e25a610b.webp",
     "imageUrl": "https://cdn-api.pandascore.co/images/player/image/27005/120134162_1029972960796563_1098245183142962318_o.png"
   },
   {
@@ -52768,7 +52967,8 @@
     "aliases": [
       "Michael van der Walt"
     ],
-    "teamLogoUrl": "https://files.bo3.gg/uploads/team/10083/image/webp-230df5bf6a5a74e10f529f793e360240.webp"
+    "teamLogoUrl": "https://files.bo3.gg/uploads/team/10083/image/webp-230df5bf6a5a74e10f529f793e360240.webp",
+    "imageUrl": "https://files.bo3.gg/uploads/player/34257/image/webp-f602d2ae7e77925e64c3ca50ba554fcf.webp"
   },
   {
     "id": "frozen",
@@ -53461,7 +53661,7 @@
     },
     "nickname": "GA1De",
     "name": "Mads Nielsen",
-    "team": "EAC Extra",
+    "team": "Esport Academy Copenhagen",
     "nationality": "Denmark",
     "countryCode": "DK",
     "age": 19,
@@ -53469,6 +53669,7 @@
     "majorAppearances": 0,
     "majorWins": 0,
     "historicalTeams": [
+      "EAC Extra",
       "WOPA Esport",
       "Prestige Esport",
       "Floki Esport"
@@ -53476,7 +53677,7 @@
     "aliases": [
       "Mads Nielsen"
     ],
-    "teamLogoUrl": "https://files.bo3.gg/uploads/team/25008/image/webp-81a64c4783fd9a10d64f5d71108b5767.webp"
+    "teamLogoUrl": "https://cdn-api.pandascore.co/images/team/image/138685/esport_academy_copenhagen_allmode.png"
   },
   {
     "id": "gab",
@@ -56589,6 +56790,60 @@
     ]
   },
   {
+    "id": "goyo007",
+    "catalogIdentity": {
+      "canonicalId": "player_5f72585c568f44ba8493d6a8016dbf43",
+      "sourceIds": [
+        {
+          "source": "balldontlie",
+          "externalId": "5236"
+        },
+        {
+          "source": "bo3",
+          "externalId": "31793"
+        },
+        {
+          "source": "faceit",
+          "externalId": "f7156ef1-866d-41dc-8a58-ee8f30f120e1"
+        },
+        {
+          "source": "liquipedia",
+          "externalId": "GOYO007"
+        },
+        {
+          "source": "pandascore",
+          "externalId": "37604"
+        },
+        {
+          "source": "steam",
+          "externalId": "76561198259206313"
+        }
+      ]
+    },
+    "nickname": "GOYO007",
+    "name": "Guillermo Castilla",
+    "team": "Ascend",
+    "nationality": "Spain",
+    "countryCode": "ES",
+    "age": 25,
+    "role": "Rifler",
+    "majorAppearances": 0,
+    "majorWins": 0,
+    "historicalTeams": [
+      "LOS GALACTICOS",
+      "FALKE ESPORTS",
+      "Kazu's Store Bois",
+      "VivoGamerTeam",
+      "x6tence",
+      "x6tence Academy"
+    ],
+    "aliases": [
+      "Guillermo Castilla"
+    ],
+    "teamLogoUrl": "https://files.bo3.gg/uploads/team/10451/image/webp-06bdd9baa7fa4f10837f5b734ede0087.webp",
+    "imageUrl": "https://files.bo3.gg/uploads/player/31793/image/webp-5d89ebacd9ed36b2e8dd257681c61c3a.webp"
+  },
+  {
     "id": "gozie",
     "catalogIdentity": {
       "canonicalId": "player_4050bc753669487d884fd1d8f2567e13",
@@ -57054,6 +57309,49 @@
     "imageUrl": "https://files.bo3.gg/uploads/player/31226/image/webp-31d7f67c7c22c204e457df3f7f922a24.webp"
   },
   {
+    "id": "greatest",
+    "catalogIdentity": {
+      "canonicalId": "player_d31a968febef4defa118804b36d39845",
+      "sourceIds": [
+        {
+          "source": "faceit",
+          "externalId": "8971bb8f-a5be-4cba-aa5e-5dc9836f638b"
+        },
+        {
+          "source": "liquipedia",
+          "externalId": "GREATEST"
+        },
+        {
+          "source": "pandascore",
+          "externalId": "48160"
+        },
+        {
+          "source": "steam",
+          "externalId": "76561198254587690"
+        }
+      ]
+    },
+    "nickname": "GREATEST",
+    "name": "Maksim Kapralov",
+    "team": "TrafficPills Esports",
+    "nationality": "Russian Federation",
+    "countryCode": "RU",
+    "age": 23,
+    "role": "Rifler",
+    "majorAppearances": 0,
+    "majorWins": 0,
+    "historicalTeams": [
+      "BAKS Esports",
+      "Team PeeP",
+      "SHIPACHI",
+      "REDraGEN"
+    ],
+    "aliases": [
+      "Максим Капралов"
+    ],
+    "teamLogoUrl": "https://files.bo3.gg/uploads/team/24682/image/webp-3488009f45ac34f189c8b64df662c821.webp"
+  },
+  {
     "id": "greatness",
     "catalogIdentity": {
       "canonicalId": "player_4916fcbfa1b14f89bd54ed7684954777",
@@ -57089,6 +57387,52 @@
       "GreatnessMONSTA",
       "Karrington Johnson"
     ]
+  },
+  {
+    "id": "grecu",
+    "catalogIdentity": {
+      "canonicalId": "player_14ca7e897c6c4118a371b2c57a0dcaea",
+      "sourceIds": [
+        {
+          "source": "bo3",
+          "externalId": "68279"
+        },
+        {
+          "source": "faceit",
+          "externalId": "75025c0f-915c-469c-b603-ecdca375ddfa"
+        },
+        {
+          "source": "liquipedia",
+          "externalId": "Grecu"
+        },
+        {
+          "source": "pandascore",
+          "externalId": "57882"
+        },
+        {
+          "source": "steam",
+          "externalId": "76561199447276880"
+        }
+      ]
+    },
+    "nickname": "grecu",
+    "name": "Andrei Grecu",
+    "team": "Balkan Outlaws",
+    "nationality": "Romania",
+    "countryCode": "RO",
+    "age": 19,
+    "role": "AWPer",
+    "majorAppearances": 0,
+    "majorWins": 0,
+    "historicalTeams": [
+      "Falcons Force",
+      "Infinite",
+      "Infinite Talent"
+    ],
+    "aliases": [
+      "Andrei Grecu"
+    ],
+    "imageUrl": "https://files.bo3.gg/uploads/player/68279/image/webp-de9405a0d90d9f7cbb28bcda8c90e9bd.webp"
   },
   {
     "id": "greeny",
@@ -58373,7 +58717,7 @@
     },
     "nickname": "h1ghnesS",
     "name": "Dmitriy Pastukhov",
-    "team": "sparta.ru",
+    "team": "无队伍",
     "nationality": "Russian Federation",
     "countryCode": "RU",
     "age": 22,
@@ -58381,7 +58725,7 @@
     "majorAppearances": 0,
     "majorWins": 0,
     "historicalTeams": [
-      "SPARTA",
+      "SPARTA Esports",
       "FLuffy Gangsters"
     ],
     "aliases": [
@@ -59976,7 +60320,7 @@
     "team": "Haunted House",
     "nationality": "Uzbekistan",
     "countryCode": "UZ",
-    "age": 23,
+    "age": 24,
     "role": "IGL",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -60765,7 +61109,7 @@
       "Demise Female",
       "Crowns Esports Club Female",
       "Squared Prospect",
-      "O+",
+      "Oplus",
       "Red Reserve Female",
       "Orbit Female",
       "Team expert Female",
@@ -61067,7 +61411,7 @@
     },
     "nickname": "her1tage",
     "name": "Asanali Serikkali",
-    "team": "6yuBoJlbl",
+    "team": "Rune Eaters Esports",
     "nationality": "Kazakhstan",
     "countryCode": "KZ",
     "age": 20,
@@ -61075,14 +61419,13 @@
     "majorAppearances": 0,
     "majorWins": 0,
     "historicalTeams": [
-      "Rune Eaters Esports",
       "ENJOY"
     ],
     "aliases": [
       "Асанали Сериккали"
     ],
-    "teamLogoUrl": "https://files.bo3.gg/uploads/team/25420/image/webp-a1d9aa33b95e8bfc390a97b48fbaf10e.webp",
-    "imageUrl": "https://files.bo3.gg/uploads/player/35548/image/webp-df615257e2bdbc46ba4639a657f0b699.webp"
+    "teamLogoUrl": "https://files.bo3.gg/uploads/team/5702/image/webp-408271a3527708cb50001ed455d34c9e.webp",
+    "imageUrl": "https://files.bo3.gg/uploads/player/35548/image/webp-932503a94cd0687385e361d74e3b6344.webp"
   },
   {
     "id": "hera",
@@ -62663,7 +63006,7 @@
     "team": "Millennium Esports",
     "nationality": "Estonia",
     "countryCode": "EE",
-    "age": 29,
+    "age": 30,
     "role": "IGL",
     "majorAppearances": 1,
     "majorWins": 0,
@@ -62915,7 +63258,7 @@
     "team": "bankaPEPSI",
     "nationality": "Russian Federation",
     "countryCode": "RU",
-    "age": 24,
+    "age": 25,
     "role": "Rifler",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -64491,7 +64834,7 @@
     "team": "Bebop",
     "nationality": "Russian Federation",
     "countryCode": "RU",
-    "age": 29,
+    "age": 30,
     "role": "AWPer",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -64791,7 +65134,7 @@
     "team": "Eternal Fire",
     "nationality": "Türkiye",
     "countryCode": "TR",
-    "age": 26,
+    "age": 27,
     "role": "Rifler",
     "majorAppearances": 1,
     "majorWins": 0,
@@ -64891,6 +65234,7 @@
     "majorAppearances": 0,
     "majorWins": 0,
     "historicalTeams": [
+      "Team Unitronic",
       "Team Nemesis Asia",
       "Alter Ego",
       "Shika",
@@ -65418,7 +65762,7 @@
     "team": "KOLESIE",
     "nationality": "Poland",
     "countryCode": "PL",
-    "age": 32,
+    "age": 33,
     "role": "IGL",
     "majorAppearances": 3,
     "majorWins": 0,
@@ -69005,7 +69349,7 @@
     "team": "TYLOO",
     "nationality": "China",
     "countryCode": "CN",
-    "age": 21,
+    "age": 22,
     "role": "AWPer",
     "majorAppearances": 4,
     "majorWins": 0,
@@ -71021,7 +71365,7 @@
     "historicalTeams": [
       "Cream Esports",
       "Movistar Riders Blue",
-      "MAD Lions E.C.",
+      "MAD Lions Esports Club",
       "KIYF Logitech",
       "KIYF Logitech G"
     ],
@@ -71945,7 +72289,7 @@
       "Juho Lampinen",
       "Juhob"
     ],
-    "teamLogoUrl": "https://cdn-api.pandascore.co/images/team/image/137035/222px_fish123_lightmode.png",
+    "teamLogoUrl": "https://files.bo3.gg/uploads/team/20905/image/webp-94adc39ff356d993163f3d48c6d96cfd.webp",
     "imageUrl": "https://cdn-api.pandascore.co/images/player/image/23622/600px_juhob_at_dh_stockholm_2015.png"
   },
   {
@@ -72104,7 +72448,7 @@
       "Games4u.se Female",
       "Bad Monkey Gaming",
       "Druidz",
-      "O+"
+      "Oplus"
     ],
     "aliases": [
       "Julia Kiran"
@@ -73656,7 +74000,7 @@
     "team": "Lunacy Team",
     "nationality": "Russian Federation",
     "countryCode": "RU",
-    "age": 21,
+    "age": 22,
     "role": "Unknown",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -76576,7 +76920,7 @@
       "Владимир Болдырев"
     ],
     "teamLogoUrl": "https://files.bo3.gg/uploads/team/16748/image/webp-5a8b3944bae1d4ac8f0d7389f6534e71.webp",
-    "imageUrl": "https://files.bo3.gg/uploads/player/37273/image/webp-99f1b2be5e979df48f3bee936423f966.webp"
+    "imageUrl": "https://files.bo3.gg/uploads/player/37273/image/webp-c88fe3b434e72153609797949273169f.webp"
   },
   {
     "id": "kennys",
@@ -77482,7 +77826,7 @@
     "team": "无队伍",
     "nationality": "Finland",
     "countryCode": "FI",
-    "age": 36,
+    "age": 37,
     "role": "Rifler",
     "majorAppearances": 1,
     "majorWins": 0,
@@ -84962,7 +85306,7 @@
     "team": "Legacy",
     "nationality": "Brazil",
     "countryCode": "BR",
-    "age": 23,
+    "age": 24,
     "role": "Rifler",
     "majorAppearances": 7,
     "majorWins": 0,
@@ -86602,7 +86946,7 @@
     "team": "Peekaboo",
     "nationality": "Poland",
     "countryCode": "PL",
-    "age": 27,
+    "age": 28,
     "role": "Rifler",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -91861,7 +92205,7 @@
     "team": "Natus Vincere",
     "nationality": "XK",
     "countryCode": "XK",
-    "age": 19,
+    "age": 20,
     "role": "Rifler",
     "majorAppearances": 3,
     "majorWins": 0,
@@ -93000,7 +93344,8 @@
       "disTroiT",
       "Marchahn Smith"
     ],
-    "teamLogoUrl": "https://files.bo3.gg/uploads/team/10083/image/webp-230df5bf6a5a74e10f529f793e360240.webp"
+    "teamLogoUrl": "https://files.bo3.gg/uploads/team/10083/image/webp-230df5bf6a5a74e10f529f793e360240.webp",
+    "imageUrl": "https://files.bo3.gg/uploads/player/36032/image/webp-69a473b7f31b65624175fdc482d36a41.webp"
   },
   {
     "id": "marci",
@@ -93936,6 +94281,10 @@
       "canonicalId": "player_d1a5665e32ec4d488305130ed0254682",
       "sourceIds": [
         {
+          "source": "bo3",
+          "externalId": "53386"
+        },
+        {
           "source": "faceit",
           "externalId": "fbee21dd-7280-46a1-a20c-ad0e96c57241"
         },
@@ -94015,7 +94364,7 @@
     "team": "无队伍",
     "nationality": "South Africa",
     "countryCode": "ZA",
-    "age": 25,
+    "age": 26,
     "role": "Rifler",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -95564,6 +95913,7 @@
     "majorAppearances": 0,
     "majorWins": 0,
     "historicalTeams": [
+      "DRGN Team",
       "eternal premium",
       "Nemiga Academy",
       "Websterz",
@@ -96201,7 +96551,7 @@
     "team": "TYLOO",
     "nationality": "China",
     "countryCode": "CN",
-    "age": 25,
+    "age": 26,
     "role": "IGL",
     "majorAppearances": 3,
     "majorWins": 0,
@@ -96827,7 +97177,7 @@
     },
     "nickname": "Miami",
     "name": "Chen Yueyu",
-    "team": "Last Bullet",
+    "team": "Beast Gaming",
     "nationality": "China",
     "countryCode": "CN",
     "age": 24,
@@ -96836,6 +97186,7 @@
     "majorWins": 0,
     "historicalTeams": [
       "Vitalem Aerem",
+      "Last Bullet",
       "Kaleido Gaming",
       "NinJa",
       "Unsettled Resentment",
@@ -96847,8 +97198,7 @@
     ],
     "aliases": [
       "陈粤渝"
-    ],
-    "teamLogoUrl": "https://files.bo3.gg/uploads/team/21505/image/webp-c5523b852731db2d46bd7018f00c6a43.webp"
+    ]
   },
   {
     "id": "michu",
@@ -97169,7 +97519,7 @@
     "team": "CHAOS",
     "nationality": "Norway",
     "countryCode": "NO",
-    "age": 27,
+    "age": 28,
     "role": "AWPer",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -98437,7 +98787,7 @@
     "team": "Venom",
     "nationality": "Sweden",
     "countryCode": "SE",
-    "age": 26,
+    "age": 27,
     "role": "Rifler",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -99727,7 +100077,7 @@
     },
     "nickname": "Momo",
     "name": "Khizar Rehman",
-    "team": "无队伍",
+    "team": "Desi Boyz",
     "nationality": "United States",
     "countryCode": "US",
     "age": 24,
@@ -100421,7 +100771,7 @@
     "team": "TYLOO",
     "nationality": "China",
     "countryCode": "CN",
-    "age": 21,
+    "age": 22,
     "role": "IGL",
     "majorAppearances": 3,
     "majorWins": 0,
@@ -100505,7 +100855,7 @@
     },
     "nickname": "motm",
     "name": "Ian Hardy",
-    "team": "SportsBetExpert",
+    "team": "EMPIRE",
     "nationality": "United States",
     "countryCode": "US",
     "age": 27,
@@ -100514,6 +100864,7 @@
     "majorWins": 0,
     "historicalTeams": [
       "Ludens Gecko",
+      "SportsBetExpert",
       "Marsborne",
       "Undone",
       "Limitless",
@@ -100530,7 +100881,7 @@
       "Vision Gaming",
       "AZIO eSports",
       "Vireo.pro",
-      "NP&R",
+      "Normal People and Rustun",
       "Born",
       "Armada eSports",
       "Etherian E-Sports",
@@ -100545,7 +100896,7 @@
     "aliases": [
       "Ian Hardy"
     ],
-    "teamLogoUrl": "https://files.bo3.gg/uploads/team/21550/image/webp-390c8d6d840faad43f69aea15e6c4802.webp",
+    "teamLogoUrl": "https://files.bo3.gg/uploads/team/331/image/webp-16f007cd66f125ba40652eb58b3b80a9.webp",
     "imageUrl": "https://cdn-api.pandascore.co/images/player/image/20564/600px_es_motm_2021.png"
   },
   {
@@ -101096,7 +101447,7 @@
     "team": "FLXRE",
     "nationality": "Russian Federation",
     "countryCode": "RU",
-    "age": 24,
+    "age": 25,
     "role": "IGL",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -101492,7 +101843,7 @@
     "team": "Denial",
     "nationality": "Denmark",
     "countryCode": "DK",
-    "age": 27,
+    "age": 28,
     "role": "Unknown",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -102023,7 +102374,7 @@
     "team": "无队伍",
     "nationality": "Norway",
     "countryCode": "NO",
-    "age": 30,
+    "age": 31,
     "role": "Rifler",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -102347,6 +102698,7 @@
     "majorAppearances": 0,
     "majorWins": 0,
     "historicalTeams": [
+      "RED Canids Academy",
       "Vasco Esports",
       "Sharks Esports",
       "Sharks Youngsters",
@@ -102614,7 +102966,7 @@
     "team": "无队伍",
     "nationality": "Russian Federation",
     "countryCode": "RU",
-    "age": 21,
+    "age": 22,
     "role": "Unknown",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -102706,7 +103058,7 @@
     "team": "ATK.gg",
     "nationality": "South Africa",
     "countryCode": "ZA",
-    "age": 31,
+    "age": 32,
     "role": "Rifler",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -103982,7 +104334,7 @@
     },
     "nickname": "neaLaN",
     "name": "Sanjar Ishakov",
-    "team": "NOVAQ",
+    "team": "BASEMENT BOYS",
     "nationality": "Kazakhstan",
     "countryCode": "KZ",
     "age": 26,
@@ -103990,6 +104342,7 @@
     "majorAppearances": 2,
     "majorWins": 0,
     "historicalTeams": [
+      "NOVAQ",
       "1win Team",
       "GamerLegion",
       "Evil Geniuses",
@@ -104000,7 +104353,7 @@
     "aliases": [
       "Санжар Исхаков"
     ],
-    "teamLogoUrl": "https://files.bo3.gg/uploads/team/20024/image/webp-3b9d65f29b1068343a52b4d22b9c6f53.webp",
+    "teamLogoUrl": "https://files.bo3.gg/uploads/team/19881/image/webp-55213281cc053922938b770104b5ebc8.webp",
     "imageUrl": "https://cdn-api.pandascore.co/images/player/image/19644/900px_nea_la_n_berlin_minor.png"
   },
   {
@@ -105495,7 +105848,7 @@
     "team": "Nexus Gaming",
     "nationality": "Belgium",
     "countryCode": "BE",
-    "age": 22,
+    "age": 23,
     "role": "Rifler",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -105846,7 +106199,7 @@
     "team": "无队伍",
     "nationality": "Denmark",
     "countryCode": "DK",
-    "age": 34,
+    "age": 35,
     "role": "AWPer",
     "majorAppearances": 2,
     "majorWins": 0,
@@ -110601,7 +110954,7 @@
     "team": "无队伍",
     "nationality": "Japan",
     "countryCode": "JP",
-    "age": 26,
+    "age": 27,
     "role": "Rifler",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -110730,7 +111083,7 @@
     "team": "无队伍",
     "nationality": "Sweden",
     "countryCode": "SE",
-    "age": 40,
+    "age": 41,
     "role": "Unknown",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -114013,7 +114366,7 @@
     },
     "nickname": "Peeping",
     "name": "Jaxon Cornwell",
-    "team": "Overtake Sector",
+    "team": "EMPIRE",
     "nationality": "United States",
     "countryCode": "US",
     "age": 21,
@@ -114021,6 +114374,7 @@
     "majorAppearances": 0,
     "majorWins": 0,
     "historicalTeams": [
+      "Overtake Sector",
       "Ludens Gecko",
       "SportsBetExpert",
       "Wildcard",
@@ -114035,7 +114389,7 @@
     "aliases": [
       "Jaxon Cornwell"
     ],
-    "teamLogoUrl": "https://files.bo3.gg/uploads/team/23579/image/webp-fa6be3053d6e630e27b396dbefdaef61.webp",
+    "teamLogoUrl": "https://files.bo3.gg/uploads/team/331/image/webp-16f007cd66f125ba40652eb58b3b80a9.webp",
     "imageUrl": "https://files.bo3.gg/uploads/player/35153/image/webp-6f5559ac277cf125443c0031b9572ff8.webp"
   },
   {
@@ -114437,7 +114791,7 @@
     "team": "RUSH Gaming",
     "nationality": "Brazil",
     "countryCode": "BR",
-    "age": 20,
+    "age": 21,
     "role": "Unknown",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -115719,7 +116073,7 @@
     "team": "EYEBALLERS",
     "nationality": "Bosnia and Herzegovina",
     "countryCode": "BA",
-    "age": 35,
+    "age": 36,
     "role": "Rifler",
     "majorAppearances": 2,
     "majorWins": 0,
@@ -116606,7 +116960,7 @@
     },
     "nickname": "points",
     "name": "Juan Camilo Londoño",
-    "team": "Blitzkrieg",
+    "team": "EXODIA",
     "nationality": "Colombia",
     "countryCode": "CO",
     "age": 29,
@@ -116628,7 +116982,6 @@
       "Juan Camilo Londoño",
       "londono"
     ],
-    "teamLogoUrl": "https://files.bo3.gg/uploads/team/4264/image/webp-ba817cdd2def87e46d2d4f96623a5372.webp",
     "imageUrl": "https://files.bo3.gg/uploads/player/30251/image/webp-c8a8814d9436acebeb328400ae6f67c5.webp"
   },
   {
@@ -118776,7 +119129,7 @@
     "team": "Australs",
     "nationality": "Chile",
     "countryCode": "CL",
-    "age": 33,
+    "age": 34,
     "role": "Entry",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -118835,7 +119188,7 @@
     "team": "Vasco Esports",
     "nationality": "Brazil",
     "countryCode": "BR",
-    "age": 28,
+    "age": 29,
     "role": "AWPer",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -119587,7 +119940,7 @@
       "Team Singularity",
       "Win Scrims Not Matches",
       "Vireo.pro",
-      "NP&R",
+      "Normal People and Rustun",
       "Born",
       "LFAO",
       "Most Wanted",
@@ -121967,6 +122320,61 @@
     "imageUrl": "https://files.bo3.gg/uploads/player/29864/image/webp-7f5e4eb076f8a34a9d4de1a431999ee9.webp"
   },
   {
+    "id": "rafex",
+    "catalogIdentity": {
+      "canonicalId": "player_b646a1c1b71646788ce050a67b488ef0",
+      "sourceIds": [
+        {
+          "source": "balldontlie",
+          "externalId": "5761"
+        },
+        {
+          "source": "bo3",
+          "externalId": "32545"
+        },
+        {
+          "source": "faceit",
+          "externalId": "982ba232-bf6b-4f99-a09a-35f75c5c98ac"
+        },
+        {
+          "source": "liquipedia",
+          "externalId": "Rafex"
+        },
+        {
+          "source": "pandascore",
+          "externalId": "34935"
+        },
+        {
+          "source": "steam",
+          "externalId": "76561198134559141"
+        }
+      ]
+    },
+    "nickname": "Rafex",
+    "name": "Rafael Pedrajas Mendoza",
+    "team": "Korvax",
+    "nationality": "Spain",
+    "countryCode": "ES",
+    "age": 24,
+    "role": "Entry",
+    "majorAppearances": 0,
+    "majorWins": 0,
+    "historicalTeams": [
+      "LOS GALACTICOS",
+      "AKA HERO",
+      "FALKE ESPORTS",
+      "Kazu's Store Bois",
+      "VivoGamerTeam",
+      "Souldazz"
+    ],
+    "aliases": [
+      "Rafael Pedrajas Mendoza",
+      "Rafex78"
+    ],
+    "teamLogoUrl": "https://files.bo3.gg/uploads/team/26047/image/webp-c9e3ccb62edbf187619853bf52fdf8fd.webp",
+    "imageUrl": "https://files.bo3.gg/uploads/player/32545/image/webp-75b68862ddce2082e3a40ae3e2f3d26e.webp"
+  },
+  {
     "id": "rafftu",
     "catalogIdentity": {
       "canonicalId": "player_b97f841445dc49ee9f43d6db30cb7302",
@@ -123594,7 +124002,7 @@
     "team": "Subtop De France",
     "nationality": "France",
     "countryCode": "FR",
-    "age": 24,
+    "age": 25,
     "role": "Rifler",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -124292,7 +124700,7 @@
     "team": "无队伍",
     "nationality": "Poland",
     "countryCode": "PL",
-    "age": 31,
+    "age": 32,
     "role": "Rifler",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -128005,7 +128413,7 @@
       "Lowkey Esports",
       "Win Scrims Not Matches",
       "Vireo.pro",
-      "NP&R",
+      "Normal People and Rustun",
       "Most Wanted",
       "LFAO"
     ],
@@ -128995,7 +129403,7 @@
     "team": "无队伍",
     "nationality": "Sweden",
     "countryCode": "SE",
-    "age": 34,
+    "age": 35,
     "role": "Unknown",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -129297,7 +129705,7 @@
     "team": "无队伍",
     "nationality": "Argentina",
     "countryCode": "AR",
-    "age": 22,
+    "age": 23,
     "role": "Rifler",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -131267,7 +131675,7 @@
     "team": "B8",
     "nationality": "Ukraine",
     "countryCode": "UA",
-    "age": 16,
+    "age": 17,
     "role": "AWPer",
     "majorAppearances": 1,
     "majorWins": 0,
@@ -131786,7 +132194,7 @@
     "team": "paiN Gaming",
     "nationality": "Brazil",
     "countryCode": "BR",
-    "age": 31,
+    "age": 32,
     "role": "AWPer",
     "majorAppearances": 7,
     "majorWins": 0,
@@ -133518,7 +133926,7 @@
     "team": "无队伍",
     "nationality": "France",
     "countryCode": "FR",
-    "age": 24,
+    "age": 25,
     "role": "IGL",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -136985,7 +137393,7 @@
     "team": "无队伍",
     "nationality": "Bulgaria",
     "countryCode": "BG",
-    "age": 36,
+    "age": 37,
     "role": "Unknown",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -138322,7 +138730,7 @@
       "AYB Esports Female",
       "LGB eSports Female",
       "Team ALTERNATE Female",
-      "O+",
+      "Oplus",
       "Team WinFakt Female",
       "n!faculty Just.Girls"
     ],
@@ -139759,6 +140167,58 @@
       "Tyler Latham"
     ],
     "imageUrl": "https://cdn-api.pandascore.co/images/player/image/17574/skadoodle.png"
+  },
+  {
+    "id": "skejs",
+    "catalogIdentity": {
+      "canonicalId": "player_c46d709563b6424e80746a4ad3514f65",
+      "sourceIds": [
+        {
+          "source": "faceit",
+          "externalId": "91e5164d-866b-4797-95cc-5d6799b4dd5f"
+        },
+        {
+          "source": "liquipedia",
+          "externalId": "Skejs"
+        },
+        {
+          "source": "pandascore",
+          "externalId": "47153"
+        },
+        {
+          "source": "steam",
+          "externalId": "76561198314821803"
+        }
+      ]
+    },
+    "nickname": "Skejs",
+    "name": "Rasmus Gleerup",
+    "team": "Spectre Esports",
+    "nationality": "Denmark",
+    "countryCode": "DK",
+    "age": 23,
+    "role": "Rifler",
+    "majorAppearances": 0,
+    "majorWins": 0,
+    "historicalTeams": [
+      "ECSTATIC",
+      "Millennium Esports",
+      "WOPA Esport",
+      "XI Esport",
+      "MASONIC",
+      "Falcons Esport",
+      "Preasy Esport",
+      "Preasy Rising",
+      "SERA Esport",
+      "Sashi Esport",
+      "DREAM Gaming",
+      "Team Atlantic",
+      "DEJAVUE"
+    ],
+    "aliases": [
+      "Rasmus Gleerup"
+    ],
+    "teamLogoUrl": "https://files.bo3.gg/uploads/team/25932/image/webp-14a676d6748e64f9105c625892f43a89.webp"
   },
   {
     "id": "skipper",
@@ -141309,7 +141769,7 @@
     "team": "Glitch",
     "nationality": "Romania",
     "countryCode": "RO",
-    "age": 23,
+    "age": 24,
     "role": "Rifler",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -141553,7 +142013,7 @@
     "team": "无队伍",
     "nationality": "France",
     "countryCode": "FR",
-    "age": 37,
+    "age": 38,
     "role": "AWPer",
     "majorAppearances": 11,
     "majorWins": 1,
@@ -143028,7 +143488,7 @@
       "Epsilon eSports Female",
       "Bad Monkey Gaming",
       "Druidz",
-      "O+",
+      "Oplus",
       "UBINITED",
       "Reason Gaming Female"
     ],
@@ -145661,7 +146121,8 @@
     ],
     "aliases": [
       "Simon Solnæs Iversen"
-    ]
+    ],
+    "teamLogoUrl": "https://files.bo3.gg/uploads/team/25932/image/webp-14a676d6748e64f9105c625892f43a89.webp"
   },
   {
     "id": "sstinix",
@@ -147633,7 +148094,7 @@
     "team": "无队伍",
     "nationality": "Sweden",
     "countryCode": "SE",
-    "age": 37,
+    "age": 38,
     "role": "Unknown",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -148384,6 +148845,10 @@
         {
           "source": "liquipedia",
           "externalId": "Summit1g"
+        },
+        {
+          "source": "pandascore",
+          "externalId": "69500"
         },
         {
           "source": "steam",
@@ -151044,14 +151509,15 @@
     },
     "nickname": "tAk",
     "name": "Vilius Keserauskas",
-    "team": "BRUTE",
+    "team": "Lithuania",
     "nationality": "Lithuania",
     "countryCode": "LT",
-    "age": 21,
+    "age": 22,
     "role": "Rifler",
     "majorAppearances": 0,
     "majorWins": 0,
     "historicalTeams": [
+      "BRUTE",
       "G2 Ares",
       "Sprout Academy",
       "AGO esports",
@@ -151061,7 +151527,7 @@
     "aliases": [
       "Vilius Keserauskas"
     ],
-    "teamLogoUrl": "https://files.bo3.gg/uploads/team/370/image/webp-3330752279ec113b69996a25fa7a6948.webp",
+    "teamLogoUrl": "https://files.bo3.gg/uploads/team/20996/image/webp-8fb91e2d751fa075c7c142d5962adca9.webp",
     "imageUrl": "https://files.bo3.gg/uploads/player/33963/image/webp-220d9e7ee93b6fb0590317d547a5ea33.webp"
   },
   {
@@ -151077,7 +151543,7 @@
     },
     "nickname": "takanashi",
     "name": "Maksim Menshikov",
-    "team": "无队伍",
+    "team": "Lavked",
     "nationality": "Russian Federation",
     "countryCode": "RU",
     "age": 20,
@@ -151085,6 +151551,7 @@
     "majorAppearances": 0,
     "majorWins": 0,
     "historicalTeams": [
+      "SPARTA Esports",
       "SPARTA",
       "FLuffy Gangsters"
     ],
@@ -151116,7 +151583,7 @@
     "team": "无队伍",
     "nationality": "Japan",
     "countryCode": "JP",
-    "age": 25,
+    "age": 26,
     "role": "Rifler",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -158301,7 +158768,7 @@
     "team": "无队伍",
     "nationality": "Canada",
     "countryCode": "CA",
-    "age": 29,
+    "age": 30,
     "role": "Unknown",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -159523,7 +159990,7 @@
     "team": "defuseBERN",
     "nationality": "Netherlands",
     "countryCode": "NL",
-    "age": 28,
+    "age": 29,
     "role": "Rifler",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -160359,7 +160826,7 @@
     "team": "无队伍",
     "nationality": "Spain",
     "countryCode": "ES",
-    "age": 28,
+    "age": 29,
     "role": "Entry",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -160367,7 +160834,7 @@
       "S2V Esports",
       "VodkaJuniors",
       "Cream Esports",
-      "MAD Lions E.C.",
+      "MAD Lions Esports Club",
       "Giants Gaming",
       "Team eu4ia",
       "Infinity eSports"
@@ -161054,7 +161521,7 @@
     "team": "无队伍",
     "nationality": "Russian Federation",
     "countryCode": "RU",
-    "age": 32,
+    "age": 33,
     "role": "IGL",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -161251,7 +161718,7 @@
     },
     "nickname": "Viggo",
     "name": "Viktor Møller Simonsen",
-    "team": "Esport Academy Copenhagen",
+    "team": "无队伍",
     "nationality": "Denmark",
     "countryCode": "DK",
     "age": 21,
@@ -161259,6 +161726,7 @@
     "majorAppearances": 0,
     "majorWins": 0,
     "historicalTeams": [
+      "Esport Academy Copenhagen",
       "EAC Extra",
       "SERA Esport",
       "AaB Esport",
@@ -161270,8 +161738,7 @@
     "aliases": [
       "Viktor Møller Simonsen",
       "Viktor Simonsen"
-    ],
-    "teamLogoUrl": "https://cdn-api.pandascore.co/images/team/image/138685/esport_academy_copenhagen_allmode.png"
+    ]
   },
   {
     "id": "viktha",
@@ -162081,7 +162548,7 @@
     },
     "nickname": "viz",
     "name": "Wesley Harris",
-    "team": "Incognito",
+    "team": "USA",
     "nationality": "United States",
     "countryCode": "US",
     "age": 25,
@@ -162095,6 +162562,7 @@
       "Third Impact",
       "Triumph",
       "Big Chillin",
+      "Incognito",
       "Positive Vibes Only",
       "Polar Ace South",
       "FakeOut Nation",
@@ -162103,6 +162571,7 @@
     "aliases": [
       "Wesley Harris"
     ],
+    "teamLogoUrl": "https://files.bo3.gg/uploads/team/5945/image/webp-b8307285d394689408bd21fae821b7bd.webp",
     "imageUrl": "https://files.bo3.gg/uploads/player/29737/image/webp-50d606f74d827a7400b4d225c7b38c2f.webp"
   },
   {
@@ -165401,7 +165870,7 @@
     },
     "nickname": "WolfY",
     "name": "Adam Andersson",
-    "team": "Chicken Coop Esports",
+    "team": "USA",
     "nationality": "United States",
     "countryCode": "US",
     "age": 28,
@@ -165434,7 +165903,7 @@
     "aliases": [
       "Adam Andersson"
     ],
-    "teamLogoUrl": "https://files.bo3.gg/uploads/team/18964/image/webp-32208d7b1162c9e2a152af1c1eb309a9.webp",
+    "teamLogoUrl": "https://files.bo3.gg/uploads/team/5945/image/webp-b8307285d394689408bd21fae821b7bd.webp",
     "imageUrl": "https://files.bo3.gg/uploads/player/23873/image/webp-6bf46ce1e7b8f249334d667f6574b09a.webp"
   },
   {
@@ -166064,7 +166533,7 @@
     },
     "nickname": "x1ron",
     "name": "Amir Bafandeh",
-    "team": "OxinGame Esport",
+    "team": "ScarX",
     "nationality": "Iran, Islamic Republic of",
     "countryCode": "IR",
     "age": 27,
@@ -166072,7 +166541,6 @@
     "majorAppearances": 0,
     "majorWins": 0,
     "historicalTeams": [
-      "ScarX",
       "Hamishegi Esports",
       "Believe",
       "ForGlory"
@@ -166080,7 +166548,7 @@
     "aliases": [
       "امیر بافنده"
     ],
-    "teamLogoUrl": "https://files.bo3.gg/uploads/team/21627/image/webp-d3e1edb19be39c205621cbdf4fafc1d9.webp",
+    "teamLogoUrl": "https://files.bo3.gg/uploads/team/20529/image/webp-0637610e36a6c965cca13d799951afca.webp",
     "imageUrl": "https://cdn-api.pandascore.co/images/player/image/31537/n_gbh_yjy4_400x400.png"
   },
   {
@@ -169411,7 +169879,7 @@
     },
     "nickname": "yAmi",
     "name": "Yalalt Oyunbileg",
-    "team": "The Audacity",
+    "team": "100RA",
     "nationality": "Mongolia",
     "countryCode": "MN",
     "age": 21,
@@ -169419,6 +169887,7 @@
     "majorAppearances": 0,
     "majorWins": 0,
     "historicalTeams": [
+      "The Audacity",
       "Chinggis Warriors",
       "IHC Esports",
       "The Huns Esports",
@@ -169435,6 +169904,7 @@
     "aliases": [
       "Оюунбилэгийн Ялалт"
     ],
+    "teamLogoUrl": "https://files.bo3.gg/uploads/team/23014/image/webp-705e794b8c86002a45e17780f4068604.webp",
     "imageUrl": "https://files.bo3.gg/uploads/player/26731/image/webp-9c1e8b4410fdaeb8b363a411eb367a36.webp"
   },
   {
@@ -174119,7 +174589,7 @@
     "team": "无队伍",
     "nationality": "Sweden",
     "countryCode": "SE",
-    "age": 22,
+    "age": 23,
     "role": "Rifler",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -174390,7 +174860,7 @@
     "team": "无队伍",
     "nationality": "United States",
     "countryCode": "US",
-    "age": 33,
+    "age": 34,
     "role": "Unknown",
     "majorAppearances": 0,
     "majorWins": 0,
@@ -174398,7 +174868,7 @@
       "Mythic",
       "Variance Gaming",
       "Vireo.pro",
-      "NP&R",
+      "Normal People and Rustun",
       "Born",
       "LFAO",
       "Most Wanted",
@@ -174982,7 +175452,7 @@
     "majorWins": 0,
     "historicalTeams": [
       "Cream Esports",
-      "MAD Lions E.C.",
+      "MAD Lions Esports Club",
       "gBots",
       "Movistar Riders",
       "Infinity eSports",
@@ -175402,7 +175872,7 @@
     "team": "SemperFi Esports",
     "nationality": "Australia",
     "countryCode": "AU",
-    "age": 21,
+    "age": 22,
     "role": "AWPer",
     "majorAppearances": 0,
     "majorWins": 0,
